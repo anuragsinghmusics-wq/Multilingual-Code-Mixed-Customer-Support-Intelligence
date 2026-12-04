@@ -1,0 +1,946 @@
+text,intent,label,source
+Double charge hua hai #TRK-9013 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+Delivery boy ne call nhi kiya aur TRK9498 delayed dikha rha h,Order Tracking,0,support_train
+Image upload fail ho rha h review section me bug hai jaldi kro 😤,Technical Support,3,support_train
+"Product toota hua mila Noida me , Arjun here pls initiate return for INV80514 yaar",Refund & Return,1,support_train
+"""Uncover the Eternal City! Return flights to Rome travel on the 21st January, for 3 nights Augustea, 3 star Hotel...",Refund & Return,1,weak_tweeteval
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Image upload fail ho rha h review section me bug hai 🐛,Technical Support,3,support_train
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+Store timing aur customer care helpline number bata do pls 🙂,General Inquiry,5,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Payment failed ho gaya par Priya ke card se amount debit ho gaya 😱,Billing & Payment,2,support_train
+"Hey I am Pooja from __LOC__Noida__, pls chk status of TRK17956 jaldi kro",Order Tracking,0,support_train
+Kya COD cash on delivery available hai Noida pincode pe,General Inquiry,5,support_train
+Mera packet INV84439 Delhi hub pe stuck h kab aayega 🚚,Order Tracking,0,support_train
+kya COD cash on delivery available hai Pune pincode pe,General Inquiry,5,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Aaj delivery honi thi ORD96844 ki par koi update nhi mila,Order Tracking,0,support_train
+Track page blank dikha rha hai #INV-67100 open karne pe 🤦,Technical Support,3,support_train
+Delivery boy ne call nhi kiya aur #INV-8883 delayed dikha rha hai 😡,Order Tracking,0,support_train
+Checkout button freeze ho jata hai android app me pls fix 🐛,Technical Support,3,support_train
+acc temporarily suspended dikha rha bina kisi reason ke 😡,Account & Access,4,support_train
+Mera packet #ORD-28958 Delhi hub pe stuck hai kab aayega ??? 📦,Order Tracking,0,support_train
+Checkout button freeze ho jata hai android app me pls fix 🤦,Technical Support,3,support_train
+Quiero devolver mi producto ORD-61160 y recibir reembolso 💔,Refund & Return,1,support_train
+Phone number update karna hai profile me par error aa rha,Account & Access,4,support_train
+Where is my parcel OD-91639 shipped to Indore last week 😡,Order Tracking,0,support_train
+Mera acc login nhi ho rha OTP hi nhi aa rha phone pe,Account & Access,4,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Mera return pickup ho gaya INV-55017 par refund pending h,Refund & Return,1,support_train
+Quiero devolver mi producto OD34695 y recibir reembolso 👎,Refund & Return,1,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD-36446 ASAP !! 👎,Refund & Return,1,support_train
+Quality bahut kharab hai #TRK-44866 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Mera packet OD89739 Mumbai hub pe stuck hai kab aayega ???,Order Tracking,0,support_train
+"Product toota hua mila Noida me , Rohan here pls initiate return for #OD-35557 ASAP !!",Refund & Return,1,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h ???,Technical Support,3,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha ??? 🐛,Technical Support,3,support_train
+Kisi ne mera email change kar diya hai account hack lag rha,Account & Access,4,support_train
+Checkout button freeze ho jata hai android app me pls fix 📱,Technical Support,3,support_train
+"Forgot password link expired , Divya from Delhi locked out 😡",Account & Access,4,support_train
+Kisi ne mera email change kar diya hai acct hack lag rha 😰,Account & Access,4,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 😡 🔑,Account & Access,4,support_train
+What is the warranty period for electronics sold here ASAP !!,General Inquiry,5,support_train
+Hi kya aap Pune me same day delivery karte ho,General Inquiry,5,support_train
+Website throwing 500 error when Pooja tries to upload receipt for OD-63875,Technical Support,3,support_train
+Kya COD cash on delivery available h Bangalore pincode pe 🙂,General Inquiry,5,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #INV-4482,Refund & Return,1,support_train
+Mera return pickup ho gaya TRK88598 par refund pending hai,Refund & Return,1,support_train
+Refund processed dikha rha h par bank me paise nhi aaye OD50963 💔,Refund & Return,1,support_train
+Delivery boy ne call nhi kiya aur TRK25374 delayed dikha rha hai,Order Tracking,0,support_train
+"Hello Arjun this side , bulk corporate order ka process kya hai 🙂",General Inquiry,5,support_train
+Bhai mera order INV26747 abhi tak deliver nhi hua 📦 😡,Order Tracking,0,support_train
+Mera packet ORD4299 Lucknow hub pe stuck he kab aayega,Order Tracking,0,support_train
+"This is a self-published book, and if you want to know why--read a few paragraphs! Those 5 star reviews must have been written by Ms. Haddon's family and friends--or perhaps, by herself! I can't imagine anyone reading the whole thing--I spent an evening with the book and a friend and we were in hyst",General Inquiry,5,weak_marc
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Track page blank dikha rha hai #OD-48343 open karne pe 🐛,Technical Support,3,support_train
+"Hello Amit this side , bulk corporate order ka process kya h",General Inquiry,5,support_train
+"Very Stupid. Once you enslave your mind to a blind, fantasy-based, utopian distortion of capitalist society, which has nothing to do with the actual functioning of that system on any level, at anytime whatsoever (and the top beneficiaries wouldn't have it any other way - no matter what this economic",Billing & Payment,2,weak_marc
+Quality bahut kharab hai OD-1572 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Invoice me GST galat laga hai for #TRK-68489 billed to Lucknow 😱,Billing & Payment,2,support_train
+Quiero devolver mi producto TRK85750 y recibir reembolso,Refund & Return,1,support_train
+"I had two Henry Dogs. One I lost in a ride at Walt Disney World, the second to replace it. I have no idea where Henry got to. But now that I found ""him"", I will have my friend again. I had this toy from the time I was six years old, almost 40 years ago, and I think I'll be seeing him again around Ch",General Inquiry,5,weak_marc
+Mera return pickup ho gaya ORD76375 par refund pending h,Refund & Return,1,support_train
+Website throwing 500 error when Arjun tries to upload receipt for ORD87187 🤦,Technical Support,3,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya OD42730,Billing & Payment,2,support_train
+EMI option work nhi kar rha checkout pe card payment failed 😡,Billing & Payment,2,support_train
+"Forgot password link expired , Karan from Bangalore locked out 🔒",Account & Access,4,support_train
+Bhai ORD-45857 ka refund abhi tak nhi aaya paise wapas karo 📦,Refund & Return,1,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar !!,Account & Access,4,support_train
+Aaj delivery honi thi INV10806 ki par koi update nhi mila jaldi kro 😤,Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card paymnt failed,Billing & Payment,2,support_train
+payment failed ho gaya par Vikram ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+Order INV-26256 tracking link not updating since 3 days 📦 yaar 😤,Order Tracking,0,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Bhai mera order #OD-86227 abhi tak deliver nhi hua 😡 jaldi kro,Order Tracking,0,support_train
+"Forgot password link expired , Rohan from Noida locked out !!",Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card pymnt failed,Billing & Payment,2,support_train
+Cuando llega mi pedido TRK-51339 a Bangalore por favor 😤,Order Tracking,0,support_train
+Invoice me GST galat laga hai for OD34248 billed to Pune ASAP !!,Billing & Payment,2,support_train
+Order #TRK-92547 tracking link not updating since 3 days 😤,Order Tracking,0,support_train
+Do you ship internationally outside India or only domestic ASAP !!,General Inquiry,5,support_train
+Gift wrap option milta hai kya checkout ke time 👋,General Inquiry,5,support_train
+Kisi ne mera email change kar diya hai account hack lag rha,Account & Access,4,support_train
+Website throwing 500 error when Karan tries to upload receipt for INV-68141,Technical Support,3,support_train
+Membership renewal benefits kya kya hain bataiye yaar,General Inquiry,5,support_train
+Bhai mera order INV-29031 abhi tak deliver nhi hua 😡,Order Tracking,0,support_train
+C'mon 5 o'clock. I don't know if my PS4 is even downloading it or if it messed up. Gah. The suspense.,Technical Support,3,weak_tweeteval
+"Product toota hua mila Jaipur me , Karan here pls initiate return for #TRK-34883 jaldi kro",Refund & Return,1,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya #OD-66647,Billing & Payment,2,support_train
+"wow - this is like the most amazing album ever. Every track so rocks...specially1) E-talking2) NyLipps3) I love Techo.great job guysMusicChoice played their whole album this Saturday night..and I was jamming to it the whole time going ""wow"".one more thing, if you're not into House/Techno/electronic ",General Inquiry,5,weak_marc
+Mon paiement a ete debite deux fois pour TRK90922 💳,Billing & Payment,2,support_train
+Invoice me GST galat laga hai for TRK84447 billed to Noida 💸,Billing & Payment,2,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Mon paiement a ete debite deux fois pour ORD45647 😱,Billing & Payment,2,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD22600,Refund & Return,1,support_train
+Kisi ne mera email change kar diya hai acct hack lag rha,Account & Access,4,support_train
+Mere account se double paisa kat gaya order INV-83535 pe 😤,Billing & Payment,2,support_train
+Mere account se double paisa kat gaya order #INV-98058 pe 😡 💸,Billing & Payment,2,support_train
+Invoice me GST galat laga hai for TRK-22327 billed to Mumbai 😱,Billing & Payment,2,support_train
+Kya COD cash on delivery available hai Bangalore pincode pe,General Inquiry,5,support_train
+Checkout button freeze ho jata he android app me pls fix yaar,Technical Support,3,support_train
+Double charge hua hai OD96448 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+"Charged twice via UPI for __OID__OD-84278__, please reverse extra amount",Billing & Payment,2,support_train
+Mon paiement a ete debite deux fois pour ORD-54565,Billing & Payment,2,support_train
+"Forgot password link expired , Karan from Delhi locked out",Account & Access,4,support_train
+Mera return pickup ho gaya TRK75012 par refund pending hai jaldi kro,Refund & Return,1,support_train
+Two factor authentication code invalid bol rha h baar baar 🔒,Account & Access,4,support_train
+Where is my parcel #INV-27100 shipped to Delhi last week 😤,Order Tracking,0,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya INV-56213,Billing & Payment,2,support_train
+"Hello Pooja this side , bulk corporate order ka process ky hai",General Inquiry,5,support_train
+Two factor authentication code invalid bol rha h baar baar 😰,Account & Access,4,support_train
+Mere account se double paisa kat gaya order TRK-2810 pe 😡,Billing & Payment,2,support_train
+Store timing aur customer care helpline number bata do pls,General Inquiry,5,support_train
+Where is my parcel INV76350 shipped to Bangalore last week !!,Order Tracking,0,support_train
+Bhai mera order OD-9808 abhi tak dlvr nhi hua 📦 😤,Order Tracking,0,support_train
+Order INV63667 tracking link not updating since 3 days 📦 😤,Order Tracking,0,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP jaldi kro",Account & Access,4,support_train
+Mon paiement a ete debite deux fois pour ORD-89308,Billing & Payment,2,support_train
+Payment failed ho gaya par Priya ke card se amount debit ho gaya,Billing & Payment,2,support_train
+"Product toota hua mila Pune me , Sneha here pls initiate return for #OD-26855",Refund & Return,1,support_train
+kya COD cash on delivery available h Indore pincode pe,General Inquiry,5,support_train
+Phone number update karna hai profile me par error aa rha,Account & Access,4,support_train
+Do you ship internationally outside India or only domestic jaldi kro 🙂,General Inquiry,5,support_train
+Order #INV-34516 tracking link not updating since 3 days 😤 jaldi kro 📦,Order Tracking,0,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+Checkout button freeze ho jata hai android app me pls fix yaar 😤,Technical Support,3,support_train
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+Double charge hua h INV10136 ka wallet me wapas dalo jaldi 😱,Billing & Payment,2,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Where is my parcel INV35237 shipped to Indore last week 🚚,Order Tracking,0,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 🔑,Account & Access,4,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK16580,Billing & Payment,2,support_train
+Invoice me GST galat laga h for ORD50946 billed to Noida,Billing & Payment,2,support_train
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+Quality bahut kharab hai TRK81071 ka mujhe full refund chahiye,Refund & Return,1,support_train
+La aplicacion se cierra sola cuando abro el carrito 🤦,Technical Support,3,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Mere account se double paisa kat gaya order TRK-95618 pe 😤,Billing & Payment,2,support_train
+"Forgot password link expired , Karan from Kolkata locked out 😡",Account & Access,4,support_train
+Order TRK22307 tracking link not updating since 3 days 📦 ???,Order Tracking,0,support_train
+Quality bahut kharab hai OD-20175 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Mera return pickup ho gaya #OD-15581 par refund pending hai 😠,Refund & Return,1,support_train
+Cuando llega mi pedido TRK-45791 a Surat por favor 📦,Order Tracking,0,support_train
+EMI option work nhi kar rha checkout pe card payment failed ASAP !!,Billing & Payment,2,support_train
+"This product was just what I was hoping for, and I had no problem with shipping. I highly recommend this product.",Order Tracking,0,weak_marc
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Account temporarily suspended dikha rha bina kisi reason ke ??? 🔒,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card payment failed 💸,Billing & Payment,2,support_train
+"Forgot password link expired , Arjun from Indore locked out",Account & Access,4,support_train
+"You don't expect music from africa to be so profesionally produced. Me from the white world, don't understand the lyrics, but we do understand the music which is a mixture between salsa, soukous and fado with always the african feeling for rithem. The soft almost borred voice of Oliver N'goma fits p",General Inquiry,5,weak_marc
+"Charged twice via UPI for __OID__ORD57598__, please reverse extra amount 😱",Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt 📦 yaar,Technical Support,3,support_train
+Website throwing 500 error when Karan tries to upload receipt for TRK67690,Technical Support,3,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+Store timing aur customer care helpline number bata do pls,General Inquiry,5,support_train
+Membership renewal benefits kya kya hain bataiye 🙂,General Inquiry,5,support_train
+"Hey I am Rahul from __LOC__Noida__, pls check status of OD68140 ASAP !! 😡",Order Tracking,0,support_train
+Mere account se double paisa kat gaya order TRK-54254 pe yaar,Billing & Payment,2,support_train
+Store timing aur customer care helpline number bata do pls ✨,General Inquiry,5,support_train
+Mera return pickup ho gaya ORD11254 par refund pending hai,Refund & Return,1,support_train
+I want to return damaged item from INV53920 and get money back,Refund & Return,1,support_train
+Hi kya aap Surat me same day delivery karte ho ASAP !!,General Inquiry,5,support_train
+Invoice me GST galat laga hai for ORD-11106 billed to Lucknow,Billing & Payment,2,support_train
+Hi kya aap Noida me same day delivery karte ho,General Inquiry,5,support_train
+Bhai mera order ORD23846 abhi tak deliver nhi hua 😤!!,Order Tracking,0,support_train
+Website throwing 500 error when Pooja tries to upload receipt for TRK-31908,Technical Support,3,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+2006 Coast to Coast for PC is great! The graphics are awesome... The game is what I had hoped for and a lot more!!,General Inquiry,5,weak_marc
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Checkout button freeze ho jata h android app me pls fix,Technical Support,3,support_train
+Quiero devolver mi producto ORD-96716 y recibir reembolso,Refund & Return,1,support_train
+Mera acc login nhi ho rha OTP hi nhi aa rha phone pe 😡 🔒,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Payment failed ho gaya par Arjun ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Mera packet #INV-48787 Jaipur hub pe stuck he kab aayega ASAP !! 😡,Order Tracking,0,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Account temporarily suspended dikha rha bina kisi reason ke ASAP !!,Account & Access,4,support_train
+Bhai mera order INV-48684 abhi tak deliver nhi hua yaar,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #ORD-21894,Refund & Return,1,support_train
+Bhai mera order OD10519 abhi tak deliver nhi hua 📦 ??? 😡,Order Tracking,0,support_train
+"Forgot password link expired , Rohan from Mumbai locked out ASAP !! 🔒",Account & Access,4,support_train
+kya COD cash on delivery available hai Lucknow pincode pe,General Inquiry,5,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #INV-85367 yaar,Refund & Return,1,support_train
+Mera packet INV-22334 Surat hub pe stuck h kab aayega !!,Order Tracking,0,support_train
+Website throwing 500 error when Vikram tries to upload receipt for #TRK-25666 🤦,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Cuando llega mi pedido TRK-67423 a Surat por favor,Order Tracking,0,support_train
+Bhai mera order INV46289 abhi tak deliver nhi hua !!,Order Tracking,0,support_train
+Mera packet TRK-78872 Bangalore hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Reset password email spam me bhi nhi mila Rohan ko 😰,Account & Access,4,support_train
+Order #TRK-96036 tracking link not updating since 3 days 😤 📦,Order Tracking,0,support_train
+Aaj delivery honi thi INV-23234 ki par koi update nhi mila,Order Tracking,0,support_train
+"I agree, the CDs are a much needed help, since it would be impossible to pronnounce the Yoruba tones without the help of a native speaker. However, the design of the book is really poor and confusing. I have found several spealling mistakes in English and Yoruba. And the grammar explanations are ver",General Inquiry,5,weak_marc
+Quiero devolver mi producto INV83613 y recibir reembolso,Refund & Return,1,support_train
+Quality bahut kharab hai TRK-41126 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+paymnt failed ho gaya par Vikram ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦,Account & Access,4,support_train
+"Hello Arjun this side , bulk corporate order ka process kya hai",General Inquiry,5,support_train
+"These wraps were not doing anything when we placed them in ""hot"" water. We searched the internet and found others having the same problem. The instructions are very poor. First off, you need to dip in boiling water (or at least some temperature level above what I would call hot). Second, the instruc",General Inquiry,5,weak_marc
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Payment failed ho gaya par Anjali ke card se amount debit ho gaya,Billing & Payment,2,support_train
+What is the warranty period for electronics sold here ❓,General Inquiry,5,support_train
+"Charged twice via UPI for __OID__ORD-89801__, plss reverse extra amount 💸",Billing & Payment,2,support_train
+"Hey I am Arjun from __LOC__Surat__, pls check status of ORD37895",Order Tracking,0,support_train
+Aaj delivery honi thi INV99974 ki par koi update nhi mila 🚚,Order Tracking,0,support_train
+Reset password email spam me bhi nhi mila Amit ko yaar,Account & Access,4,support_train
+I want to return damaged item from #OD-29823 and get money back,Refund & Return,1,support_train
+Track page blank dikha rha hai #INV-56558 open karne pe,Technical Support,3,support_train
+App bar bar crash ho rha he checkout karte waqt 😡,Technical Support,3,support_train
+"Forgot password link expired , Pooja from Jaipur locked out",Account & Access,4,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #INV-79890 jaldi kro 👎,Refund & Return,1,support_train
+Quality bahut kharab hai OD61051 ka mujhe full refund chahiye,Refund & Return,1,support_train
+"Charged twice via UPI for __OID__#OD-35270__, please reverse extra amount !! 💸",Billing & Payment,2,support_train
+"Forgot password link expired , Divya from Pune locked out ASAP !! 🔑",Account & Access,4,support_train
+Where is my parcel TRK-45676 shipped to Bangalore last week jaldi kro,Order Tracking,0,support_train
+Payment failed ho gaya par Neha ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Cuando llega mi pedido OD9127 a Noida por favor yaar 🚚,Order Tracking,0,support_train
+"Wrong item delivered for __OID__ORD57795__, exchange ya refund chahiye ASAP",Refund & Return,1,support_train
+"I went by the Squeem chart and my waist measurements to find the correct size but to my suprise the waist cincher did not fit. Warning, you cannot return for a refund; only merchandise credit/exchange. Also, the cincher smelled like burnt rubber. Very bulky and will be visible through clothing so yo",Billing & Payment,2,weak_marc
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Invoice me GST galat laga hai for ORD-99986 billed to Jaipur 💳,Billing & Payment,2,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+"This is probably the best southside CD to ever come out. Pretty much every song has a guest or 2 on the track. From the late Fat Pat, to Botany Boys, Mr. 3-2, Big Steve, Chris Ward, H.A.W.K, and many more. This is how a southside CD should always be.",General Inquiry,5,weak_marc
+Do you ship internationally outside India or only domestic 👋,General Inquiry,5,support_train
+Quality bahut kharab h #OD-31880 ka mujhe full refund chahiye 😠,Refund & Return,1,support_train
+Payment failed ho gaya par Amit ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Track page blank dikha rha hai TRK33849 open karne pe 😤,Technical Support,3,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Phone number update karna hai profile me par error aa rha,Account & Access,4,support_train
+Website throwing 500 error when Neha tries to upload receipt for INV-25605,Technical Support,3,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya ORD62215,Billing & Payment,2,support_train
+Mere account se double paisa kat gaya order #OD-79065 pe 📦 😡,Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt 😤 ASAP !!,Technical Support,3,support_train
+Hi ky aap Kolkata me same day delivery karte ho,General Inquiry,5,support_train
+Bhai #TRK-36045 ka refund abhi tak nhi aaya paise wapas karo,Refund & Return,1,support_train
+Where is my parcel OD-31110 shipped to Delhi last week,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD90419 👎,Refund & Return,1,support_train
+Mere account se double paisa kat gaya order OD53875 pe 📦 💳,Billing & Payment,2,support_train
+Reset password email spam me bhi nhi mila Divya ko,Account & Access,4,support_train
+"Charged twice via UPI for __OID__INV46753__, please reverse extra amount ASAP !!",Billing & Payment,2,support_train
+Mera packet #INV-41637 Kolkata hub pe stuck hai kab aayega,Order Tracking,0,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #INV-76558 👎,Refund & Return,1,support_train
+Quality bahut kharab hai INV-28722 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #ORD-62305 😠,Refund & Return,1,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Double charge hua hai ORD-97684 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+"Charged twice via UPI for __OID__#OD-87696__, plz reverse extra amount 😡",Billing & Payment,2,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h 🤦,Technical Support,3,support_train
+Bhai mera order ORD48388 abi tak deliver nhi hua 😡 jaldi kro 😤,Order Tracking,0,support_train
+Mon paiement a ete debite deux fois pour #OD-70678,Billing & Payment,2,support_train
+Quiero devolver mi producto TRK44530 y recibir reembolso !! 👎,Refund & Return,1,support_train
+Quiero devolver mi producto #OD-61290 y recibir reembolso ???,Refund & Return,1,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya OD-13224,Billing & Payment,2,support_train
+Mera packet ORD-27651 Pune hub pe stuck h kab aayega,Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Quality bahut kharab h INV58782 ka mujhe full refund chahiye 😡,Refund & Return,1,support_train
+Refund processed dikha rha h par bank me paise nhi aaye OD-30549,Refund & Return,1,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #INV-80228 👎,Refund & Return,1,support_train
+"Forgot password link expired , Rohan from Kolkata locked out ASAP !! 🔒",Account & Access,4,support_train
+Mere account se double paisa kat gaya order INV53956 pe 📦,Billing & Payment,2,support_train
+"My daughter, almost 7, loves this game. She got it a few weeks ago and still plays with it every day. We did have to upgrade our system, but the game hasn't crashed since and hasn't been slow. Despite what others have said this game has lots of levels and takes lots of practice to master the freesty",Technical Support,3,weak_marc
+App update ke baad bahut slow chal rha h aur hang ho rha 😤,Technical Support,3,support_train
+Mere account se double paisa kat gaya order #TRK-44864 pe 😡,Billing & Payment,2,support_train
+"Product toota hua mila Noida me , Amit here pls initiate return for #INV-91569 jaldi kro",Refund & Return,1,support_train
+"Hello Sneha this side , bulk corporate order ka process kya hai",General Inquiry,5,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+Aaj delivery honi thi TRK42620 ki par koi update nhi mila ASAP !! 😤,Order Tracking,0,support_train
+Track page blank dikha rha hai ORD-5650 open karne pe 😤,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Image upload fail ho rha h review section me bug h jaldi kro 🐛,Technical Support,3,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+App bar bar crash ho rha hai checkout karte waqt 📦 🤦,Technical Support,3,support_train
+App bar bar crash ho rha hai checkout karte waqt 😡,Technical Support,3,support_train
+Bhai mera order INV-27721 abhi tak deliver nhi hua 😤,Order Tracking,0,support_train
+Do you ship internationally outside India or only domestic yaar,General Inquiry,5,support_train
+Aaj delivery honi thi INV-62892 ki par koi update nhi mila ASAP !!,Order Tracking,0,support_train
+Cuando llega mi pedido ORD-41409 a Kolkata por favor 🚚,Order Tracking,0,support_train
+Website throwing 500 error when Anjali tries to upload receipt for ORD-65009,Technical Support,3,support_train
+Delivery boy ne call nhi kiya aur #ORD-78968 delayed dikha rha hai,Order Tracking,0,support_train
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+Mon paiement a ete debite deux fois pour OD-47756,Billing & Payment,2,support_train
+acct temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+I want to return damaged item from #OD-19358 and get money back,Refund & Return,1,support_train
+Mera return pickup ho gaya TRK57217 par refund pending hai yaar,Refund & Return,1,support_train
+Track page blank dikha rha hai INV-42170 open karne pe yaar 📱,Technical Support,3,support_train
+Mera packet INV-99380 Bangalore hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Payment failed ho gaya par Vikram ke card se amount debit ho gaya !!,Billing & Payment,2,support_train
+"Forgot password link expired , Arjun from Lucknow locked out",Account & Access,4,support_train
+Invoice me GST galat laga h for INV-42412 billed to Bangalore,Billing & Payment,2,support_train
+Do you ship internationally outside India or only domestic ASAP !!,General Inquiry,5,support_train
+"Wrong item delivered for __OID__#ORD-5209__, exchange ya refund chahiye ASAP",Refund & Return,1,support_train
+Double charge hua hai TRK23294 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+EMI option work nhi kar rha checkout pe card payment failed !!,Billing & Payment,2,support_train
+Mere acct se double paisa kat gaya order OD-1681 pe yaar,Billing & Payment,2,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Mon paiement a ete debite deux fois pour TRK29837,Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt,Technical Support,3,support_train
+Mera return pickup ho gaya INV41129 par refund pending hai ASAP !! 💔,Refund & Return,1,support_train
+Delivery boy ne call nhi kiya aur ORD59166 delayed dikha rha hai 😤,Order Tracking,0,support_train
+Aaj delivery honi thi OD-27132 ki par koi update nhi mila yaar,Order Tracking,0,support_train
+Mera packet ORD-53653 Mumbai hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Order INV31232 tracking link not updating since 3 days 😤 🚚,Order Tracking,0,support_train
+Aaj delivery honi thi #ORD-23723 ki par koi update nhi mila 😤,Order Tracking,0,support_train
+"Hey I am Pooja from __LOC__Jaipur__, pls check status of INV46189 😡",Order Tracking,0,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+La aplicacion se cierra sola cuando abro el carrito 🐛,Technical Support,3,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Mon paiement a ete debite deux fois pour #INV-78908,Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt 😡,Technical Support,3,support_train
+"Hey I am Rahul from __LOC__Mumbai__, pls check status of TRK61636 📦",Order Tracking,0,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP yaar",Account & Access,4,support_train
+Membership renewal benefits kya kya hain bataiye ???,General Inquiry,5,support_train
+Website throwing 500 error when Anjali tries to upload receipt for #INV-5978 😤,Technical Support,3,support_train
+Aaj delivery honi thi INV-29105 ki par koi update nhi mila,Order Tracking,0,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+paymnt failed ho gaya par Divya ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+"Wrong item delivered for __OID__OD34553__, exchange ya refund chahiye ASAP 💔",Refund & Return,1,support_train
+Mon paiement a ete debite deux fois pour #INV-46221,Billing & Payment,2,support_train
+payment failed ho gaya par Divya ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Checkout button freeze ho jata he android app me pls fix 🐛,Technical Support,3,support_train
+Double charge hua hai #TRK-62485 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+Mon paiement a ete debite deux fois pour #ORD-94342 ??? 💳,Billing & Payment,2,support_train
+"I'm a 100% satisfied with the Squeem Magical Lingerie Shapewear. It delivers what it promises, everything that describes the product it's true. It reduces about 2 inches instantly, it hardly shows with thin clothes, it doesn't let me eat a lot and I feel full the rest of the day, It recommends to we",Order Tracking,0,weak_marc
+Kya COD cash on delivery available hai Delhi pincode pe ❓,General Inquiry,5,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP 🔒",Account & Access,4,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦,Account & Access,4,support_train
+"Product toota hua mila Bangalore me , Neha here pls initiate return for INV-29082",Refund & Return,1,support_train
+"The screen arrived in a cardboard box that was pretty beat up. The screen itself is very lightweight, very cheesy looking. The ""finish"" was worn across the entire top of the screen. I knew this wasn't solid brass, but I expected something that at least looked decent from a distance for the price I p",Order Tracking,0,weak_marc
+Bhai #TRK-12686 ka refund abhi tak nhi aaya paise wapas karo 📦 yaar 😠,Refund & Return,1,support_train
+"Hello Priya this side , bulk corporate order ka process kya hai 👋",General Inquiry,5,support_train
+Bhai mera order ORD-73220 abhi tak deliver nhi hua 😡!! 🚚,Order Tracking,0,support_train
+Order OD-40044 tracking link not updating since 3 days 😡 📦,Order Tracking,0,support_train
+Mera packet TRK-67001 Mumbai hub pe stuck hai kab aayega 🚚,Order Tracking,0,support_train
+Quality bahut kharab hai #TRK-88687 ka mujhe full refund chahiye 👎,Refund & Return,1,support_train
+Track page blank dikha rha hai TRK88422 open karne pe 🐛,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar ASAP !! 🔒,Account & Access,4,support_train
+Bhai mera order #ORD-96566 abhi tak deliver nhi hua 😤,Order Tracking,0,support_train
+Mera packet TRK91930 Surat hub pe stuck hai kab aayega 😡,Order Tracking,0,support_train
+"Hey I am Amit from __LOC__Delhi__, pls chk status of #INV-89252",Order Tracking,0,support_train
+Membership renewal benefits kya kya hain bataiye !! 👋,General Inquiry,5,support_train
+Cuando llega mi pedido ORD-47640 a Delhi por favor 😡,Order Tracking,0,support_train
+"Hey I am Rohan from __LOC__Delhi__, pls check status of #TRK-94092",Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+"Forgot password link expired , Anjali from Mumbai locked out",Account & Access,4,support_train
+Do you ship internationally outside India or only domestic 🙂,General Inquiry,5,support_train
+Hi ky aap Mumbai me same day delivery karte ho !!,General Inquiry,5,support_train
+Image upload fail ho rha h review section me bug hai 📱,Technical Support,3,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h ASAP !!,Technical Support,3,support_train
+Bhai #OD-9263 ka refund abi tak nhi aaya paise wapas karo jaldi kro,Refund & Return,1,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+"Wow, what people will do behind jealousy and revenge - there are some doors you should not open, and if you do - be prepared for what you find behind it!",General Inquiry,5,weak_marc
+Track page blank dikha rha hai ORD53083 open karne pe,Technical Support,3,support_train
+Do you ship internationally outside India or only domestic !!,General Inquiry,5,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 😤 🔒,Account & Access,4,support_train
+Checkout button freeze ho jata hai android app me pls fix 📱,Technical Support,3,support_train
+Aaj delivery honi thi #INV-69117 ki par koi update nhi mila,Order Tracking,0,support_train
+Mon paiement a ete debite deux fois pour INV-99055,Billing & Payment,2,support_train
+Track page blank dikha rha hai TRK93427 open karne pe,Technical Support,3,support_train
+I want to return damaged item from OD9944 and get money back 💔,Refund & Return,1,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha ???,Technical Support,3,support_train
+Mon paiement a ete debite deux fois pour __OID__#TRK-8846__!!,Billing & Payment,2,support_train
+Invoice me GST galat laga he for #INV-20080 billed to Delhi jaldi kro,Billing & Payment,2,support_train
+Double charge hua hai ORD83728 ka wallet me wapas dalo jaldi jaldi kro,Billing & Payment,2,support_train
+I want to return damaged item from INV-8124 and get money back ???,Refund & Return,1,support_train
+Mere account se double paisa kat gaya order OD43378 pe 😤 😱,Billing & Payment,2,support_train
+Bhai OD12181 ka refund abhi tak nhi aaya paise wapas karo,Refund & Return,1,support_train
+Mera return pickup ho gaya INV45063 par refund pending hai,Refund & Return,1,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Kisi ne mera email change kar diya hai account hack lag rha,Account & Access,4,support_train
+Payment failed ho gaya par Vikram ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Bhai INV-80417 ka refund abhi tak nhi aaya paise wapas karo 😤 yaar,Refund & Return,1,support_train
+"Product toota hua mila Kolkata me , Pooja here pls initiate return for TRK33820",Refund & Return,1,support_train
+"Hey I am Rohan from __LOC__Indore__, pls check status of OD38760 😤",Order Tracking,0,support_train
+Delivery boy ne call nhi kiya aur TRK-29924 delayed dikha rha hai,Order Tracking,0,support_train
+I want to return damaged item from TRK-56198 and get money back 😡,Refund & Return,1,support_train
+Store timing aur customer care helpline number bata do pls,General Inquiry,5,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP 🔒",Account & Access,4,support_train
+"Forgot password link expired , Sneha from Delhi locked out 🔒",Account & Access,4,support_train
+Aaj delivery honi thi OD-62394 ki par koi update nhi mila,Order Tracking,0,support_train
+Track page blank dikha rha hai TRK-14675 open karne pe,Technical Support,3,support_train
+"Hey I am Priya from __LOC__Pune__, pls check status of ORD-49763 🚚",Order Tracking,0,support_train
+Mere acct se double paisa kat gaya order TRK-71451 pe 😡,Billing & Payment,2,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya #OD-1270 jaldi kro,Billing & Payment,2,support_train
+Mera packet #OD-95133 Bangalore hub pe stuck hai kab aayega 🚚,Order Tracking,0,support_train
+Cuando llega mi pedido OD49485 a Noida por favor 😡,Order Tracking,0,support_train
+Checkout button freeze ho jata h android app me pls fix ASAP !!,Technical Support,3,support_train
+ky COD cash on delivery available hai Noida pincode pe 🙂,General Inquiry,5,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Bhai mera order INV-72427 abhi tak deliver nhi hua yaar,Order Tracking,0,support_train
+Hi kya aap Delhi me same day delivery karte ho ❓,General Inquiry,5,support_train
+I want to return damaged item from OD53957 and get money back,Refund & Return,1,support_train
+"Product toota hua mila Lucknow me , Vikram here pls initiate return for INV92344",Refund & Return,1,support_train
+Image upload fail ho rha h review section me bug h,Technical Support,3,support_train
+Checkout button freeze ho jata hai android app me pls fix !!,Technical Support,3,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Cuando llega mi pedido INV-76549 a Kolkata por favor,Order Tracking,0,support_train
+Hi kya aap Pune me same day delivery karte ho,General Inquiry,5,support_train
+Bhai mera order #INV-66053 abhi tak deliver nhi hua 😤!!,Order Tracking,0,support_train
+Cuando llega mi pedido #ORD-86754 a Jaipur por favor,Order Tracking,0,support_train
+Website throwing 500 error when Priya tries to upload receipt for #INV-92486,Technical Support,3,support_train
+"Hello Divya this side , bulk corporate order ka process kya he 👋",General Inquiry,5,support_train
+"Wrong item delivered for __OID__#OD-63837__, exchange ya refund chahiye ASAP 😡",Refund & Return,1,support_train
+Mon paiement a ete debite deux fois pour TRK75258,Billing & Payment,2,support_train
+"Product toota hua mila Mumbai me , Rohan here pls initiate return for OD-92873 yaar",Refund & Return,1,support_train
+"Hello Neha this side , bulk corporate order ka process kya hai ❓",General Inquiry,5,support_train
+EMI option work nhi kar rha checkout pe card payment failed !!,Billing & Payment,2,support_train
+Hi kya aap Mumbai me same day delivery karte ho,General Inquiry,5,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya #OD-27460 💸,Billing & Payment,2,support_train
+Image upload fail ho rha h review section me bug he,Technical Support,3,support_train
+Mera acc login nhi ho rha OTP hi nhi aa rha phone pe 😤 🔑,Account & Access,4,support_train
+"Charged twice via UPI for __OID__#INV-28030__, plz reverse extra amount jaldi kro",Billing & Payment,2,support_train
+Kisi ne mera email change kar diya hai account hack lag rha jaldi kro 🔒,Account & Access,4,support_train
+Aaj delivery honi thi INV-69104 ki par koi update nhi mila jaldi kro,Order Tracking,0,support_train
+App bar bar crash ho rha hai checkout karte waqt 😤,Technical Support,3,support_train
+"Charged twice via UPI for __OID__#INV-14418__, please reverse extra amount",Billing & Payment,2,support_train
+Reset password email spam me bhi nhi mila Neha ko,Account & Access,4,support_train
+"This would be a nifty little contraption if it wasn't for the fact that you can't change the top -- my primary impetus for buying it.I have a Handspring Visor and lost my stylus. I didn't want to pay for shipping on a new stylus 3-pack from Handspring, so I went to Best Buy and purchased this instea",Order Tracking,0,weak_marc
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+App bar bar crash ho rha he checkout karte waqt 😡 📱,Technical Support,3,support_train
+Mon paiement a ete debite deux fois pour OD8425,Billing & Payment,2,support_train
+"Hello Arjun this side , bulk corporate order ka process kya hai ??? ✨",General Inquiry,5,support_train
+Refund processed dikha rha h par bank me paise nhi aaye INV34449,Refund & Return,1,support_train
+payment failed ho gaya par Divya ke card se amount debit ho gaya 💸,Billing & Payment,2,support_train
+"Forgot password link expired , Rohan from Indore locked out",Account & Access,4,support_train
+I want to return damaged item from ORD-2514 and get money back,Refund & Return,1,support_train
+Aaj delivery honi thi #INV-9926 ki par koi update nhi mila ??? 😡,Order Tracking,0,support_train
+Hi kya aap Indore me same day delivery karte ho,General Inquiry,5,support_train
+Payment failed ho gaya par Vikram ke card se amount debit ho gaya ???,Billing & Payment,2,support_train
+Delivery boy ne call nhi kiya aur #OD-53575 delayed dikha rha hai 🚚,Order Tracking,0,support_train
+Checkout button freeze ho jata hai android app me pls fix 🤦,Technical Support,3,support_train
+La aplicacion se cierra sola cuando abro el carrito jaldi kro,Technical Support,3,support_train
+Payment failed ho gaya par Anjali ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+"Forgot password link expired , Sneha from Jaipur locked out",Account & Access,4,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 😤 jaldi kro,Account & Access,4,support_train
+Order INV-84183 tracking link not updating since 3 days 😡 jaldi kro,Order Tracking,0,support_train
+Mera packet ORD84181 Noida hub pe stuck h kab aayega !!,Order Tracking,0,support_train
+Gift wrap option milta hai kya checkout ke time ASAP !!,General Inquiry,5,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD-2464,Refund & Return,1,support_train
+Mere account se double paisa kat gaya order #OD-12537 pe 📦,Billing & Payment,2,support_train
+paymnt failed ho gaya par Priya ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya ORD89242 yaar 😱,Billing & Payment,2,support_train
+"Yet another example of an superb book done a serious disservice by e-book publishers.Multiple spelling errors, improperly placed figures & captions, whole sections of the book written in CAPS for some reason.If you are looking for an excellent reference on traditional timber framing, look no further",Technical Support,3,weak_marc
+Where is my parcel INV10191 shipped to Indore last week ASAP !!,Order Tracking,0,support_train
+Mere account se double paisa kat gaya order INV45977 pe 📦,Billing & Payment,2,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦,Account & Access,4,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Image upload fail ho rha h review section me bug h 📱,Technical Support,3,support_train
+"Hey I am Divya from __LOC__Kolkata__, pls check status of #TRK-52419 jaldi kro",Order Tracking,0,support_train
+pymnt failed ho gaya par Amit ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Invoice me GST galat laga hai for ORD69016 billed to Lucknow,Billing & Payment,2,support_train
+kya COD cash on delivery available hai Surat pincode pe ✨,General Inquiry,5,support_train
+Cuando llega mi pedido #ORD-15566 a Bangalore por favor,Order Tracking,0,support_train
+payment failed ho gaya par Priya ke card se amount debit ho gaya,Billing & Payment,2,support_train
+"Hey I am Rohan from __LOC__Surat__, pls check status of OD-4767 📦",Order Tracking,0,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK65184,Billing & Payment,2,support_train
+Phone number update karna hai profile me par error aa rha 🔒,Account & Access,4,support_train
+Kisi ne mera email change kar diya h account hack lag rha yaar 😡,Account & Access,4,support_train
+Reset password email spam me bhi nhi mila Karan ko,Account & Access,4,support_train
+Mera acc login nhi ho rha OTP hi nhi aa rha phone pe,Account & Access,4,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦 🔒,Account & Access,4,support_train
+Cuando llega mi pedido OD-9986 a Mumbai por favor ??? 😡,Order Tracking,0,support_train
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+Website throwing 500 error when Anjali tries to upload receipt for #INV-89355,Technical Support,3,support_train
+Mera packet ORD-7293 Noida hub pe stuck hai kab aayega 😤,Order Tracking,0,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya INV2654 jaldi kro,Billing & Payment,2,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+account temporarily suspended dikha rha bina kisi reason ke 🔒,Account & Access,4,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK50803 yaar 😱,Billing & Payment,2,support_train
+Aaj delivery honi thi ORD-52514 ki par koi update nhi mila 📦,Order Tracking,0,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Where is my parcel INV-95196 shipped to Kolkata last week ??? 😤,Order Tracking,0,support_train
+Aaj delivery honi thi #INV-6588 ki par koi update nhi mila jaldi kro 😡,Order Tracking,0,support_train
+"Product toota hua mila Pune me , Divya here pls initiate return for #TRK-42950 😡",Refund & Return,1,support_train
+Reset password email spam me bhi nhi mila Rohan ko !!,Account & Access,4,support_train
+I want to return damaged item from #TRK-42497 and get money back ASAP !! 👎,Refund & Return,1,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Double charge hua he #INV-50556 ka wallet me wapas dalo jaldi 💸,Billing & Payment,2,support_train
+Book shipped quickly and was in excellent condition as stated. Easy transaction would buy again,Order Tracking,0,weak_marc
+Track page blank dikha rha hai OD-98346 open karne pe,Technical Support,3,support_train
+"Charged twice via UPI for __OID__#TRK-28609__, plz reverse extra amount ASAP !! 💳",Billing & Payment,2,support_train
+Delivery boy ne call nhi kiya aur #INV-28041 delayed dikha rha hai yaar,Order Tracking,0,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Mere account se double paisa kat gaya order INV-96643 pe 😡 😱,Billing & Payment,2,support_train
+Quality bahut kharab hai INV-80248 ka mujhe full refund chahiye,Refund & Return,1,support_train
+"I ordered this DashMat for a specific vehicle, it was not the correct mat. I returned the original one and they sent me an exact duplicate of the wrong mat. I can't seem to get the correct one and therefore it sits in a box!!!!!!",Refund & Return,1,weak_marc
+Mon paiement a ete debite deux fois pour OD-8967 😡,Billing & Payment,2,support_train
+"Charged twice via UPI for __OID__INV-23890__, pls reverse extra amount",Billing & Payment,2,support_train
+Refund processed dikha rha h par bank me paise nhi aaye OD-65900,Refund & Return,1,support_train
+Where is my parcel INV31524 shipped to Jaipur last week 😡,Order Tracking,0,support_train
+Reset password email spam me bhi nhi mila Anjali ko,Account & Access,4,support_train
+Image upload fail ho rha h review section me bug hai 😤,Technical Support,3,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+"I thought it was funny that I bought this product without knowing it was a mix. I read the header very quickly and just thought it was packaged cookies. But no, it is cookie MIX and I guess I should have noticed that since it is right in the title.This is the first time I have ever tried baking with",Order Tracking,0,weak_marc
+Gift wrap option milta hai kya checkout ke time yaar ✨,General Inquiry,5,support_train
+Website throwing 500 error when Priya tries to upload receipt for #ORD-46438,Technical Support,3,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Account temporarily suspended dikha rha bina kisi reason ke ??? 🔒,Account & Access,4,support_train
+"The idea behind God was in this Place and I, i did not know it is excellent. Take the famous line from Jacob at Beth-el, and see how it has been interpreted throughout the ages by various Jewish worthies. In the process, have them talk to Jacob in a kind of free form midrash, unshackled by time. And",Account & Access,4,weak_marc
+Two factor authentication code invalid bol rha h baar baar 😡,Account & Access,4,support_train
+Delivery boy ne call nhi kiya aur #OD-59460 delayed dikha rha hai,Order Tracking,0,support_train
+Reset password email spam me bhi nhi mila Pooja ko,Account & Access,4,support_train
+Mera packet INV13330 Noida hub pe stuck hai kab aayega 📦,Order Tracking,0,support_train
+Membership renewal benefits kya ky hain bataiye,General Inquiry,5,support_train
+La aplicacion se cierra sola cuando abro el carrito 😤,Technical Support,3,support_train
+kya COD cash on delivery available hai Delhi pincode pe yaar,General Inquiry,5,support_train
+"Hello Divya this side , bulk corporate order ka process ky hai ❓",General Inquiry,5,support_train
+Quality bahut kharab hai #OD-76443 ka mujhe full refund chahiye,Refund & Return,1,support_train
+"Wrong item delivered for __OID__TRK-79078__, exchange ya refund chahiye ASAP 😠",Refund & Return,1,support_train
+Hillary whacker @user rehashes the same article he wrote 6 weeks ago. NOT ONE new fact in Sept 7 piece.,Account & Access,4,weak_tweeteval
+"What it is about ""Henry Dog"". My daughter was 6 when we gave her Henry. Love is not the word. Obsession! A few years later my ex-wife decided he had to go. Under the guise of an ""incurable"" lice infection my ex-wife threw him out. Trauma followed. We bought a replacement which my daughter has safely",General Inquiry,5,weak_marc
+Quality bahut kharab h #ORD-98112 ka mujhe full refund chahiye jaldi kro,Refund & Return,1,support_train
+Double charge hua h #OD-22278 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+"""QT @user In the original draft of the 7th book, Remus Lupin survived the Battle of Hogwarts. #HappyBirthdayRemusLupin""",Billing & Payment,2,weak_tweeteval
+Double charge hua hai #OD-51481 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Bhai TRK27306 ka refund abhi tak nhi aaya paise wapas karo 📦 💔,Refund & Return,1,support_train
+"Charged twice via UPI for __OID__#OD-99469__, please reverse extra amount ???",Billing & Payment,2,support_train
+Mon paiement a ete debite deux fois pour ORD35702 yaar,Billing & Payment,2,support_train
+Gift wrap option milta hai kya checkout ke time jaldi kro 👋,General Inquiry,5,support_train
+App bar bar crash ho rha hai checkout karte waqt 😡 🐛,Technical Support,3,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK86084,Billing & Payment,2,support_train
+Quiero devolver mi producto ORD90429 y recibir reembolso 😡,Refund & Return,1,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya INV-55956,Billing & Payment,2,support_train
+I want to return damaged item from OD-48077 and get money back 😡,Refund & Return,1,support_train
+Image upload fail ho rha h review section me bug hai yaar 🐛,Technical Support,3,support_train
+Quality bahut kharab hai #ORD-42407 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Checkout button freeze ho jata hai android app me pls fix jaldi kro,Technical Support,3,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+"Hello Sneha this side , bulk corporate order ka process kya hai",General Inquiry,5,support_train
+Website throwing 500 error when Arjun tries to upload receipt for __OID__TRK50434__!! 🤦,Technical Support,3,support_train
+EMI option work nhi kar rha checkout pe card payment failed ???,Billing & Payment,2,support_train
+I want to return damaged item from ORD-19961 and get money back 😡,Refund & Return,1,support_train
+Quality bahut kharab hai #INV-96692 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Membership renewal benefits kya kya hain bataiye ??? ✨,General Inquiry,5,support_train
+"Hey I am Pooja from __LOC__Mumbai__, pls chk status of #TRK-35459",Order Tracking,0,support_train
+Order OD-12402 tracking link not updating since 3 days,Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke 🔒,Account & Access,4,support_train
+Aaj delivery honi thi INV36845 ki par koi update nhi mila,Order Tracking,0,support_train
+Mon paiement a ete debite deux fois pour ORD35192,Billing & Payment,2,support_train
+Account temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Payment failed ho gaya par Vikram ke card se amount debit ho gaya jaldi kro,Billing & Payment,2,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Two factor authentication code invalid bol rha h baar baar ???,Account & Access,4,support_train
+Quiero devolver mi producto OD-22429 y recibir reembolso,Refund & Return,1,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP 🔑",Account & Access,4,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP jaldi kro 🔑",Account & Access,4,support_train
+Quiero devolver mi producto #INV-92268 y recibir reembolso,Refund & Return,1,support_train
+pymnt failed ho gaya par Sneha ke card se amount debit ho gaya jaldi kro,Billing & Payment,2,support_train
+Hi kya aap Lucknow me same day delivery karte ho ✨,General Inquiry,5,support_train
+This is such a great game both my 3 year old son and 7 year old daughter love it. I like to play to if they would let me! So much fun decorating the rooms and so many choices to keep you playing Great game. Not at all what you would think a Barbie game would be. Great fun for all!!,General Inquiry,5,weak_marc
+Website throwing 500 error when Rohan tries to upload receipt for OD12378,Technical Support,3,support_train
+App bar bar crash ho rha hai checkout karte waqt 😡 📱,Technical Support,3,support_train
+Double charge hua hai #OD-45622 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+payment failed ho gaya par Rahul ke card se amount debit ho gaya jaldi kro,Billing & Payment,2,support_train
+Phone number update karna hai profile me par error aa rha,Account & Access,4,support_train
+Hi ky aap Noida me same day delivery karte ho,General Inquiry,5,support_train
+payment failed ho gaya par Pooja ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+Bhai #TRK-57146 ka refund abhi tak nhi aaya paise wapas karo 😤 👎,Refund & Return,1,support_train
+"Product toota hua mila Lucknow me , Rohan here pls initiate return for ORD-30439 💔",Refund & Return,1,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Track page blank dikha rha h ORD-37306 open karne pe,Technical Support,3,support_train
+Order #OD-82807 tracking link not updating since 3 days 😤,Order Tracking,0,support_train
+Where is my parcel OD89992 shipped to Surat last week,Order Tracking,0,support_train
+Bhai mera order INV1944 abhi tak deliver nhi hua 😤,Order Tracking,0,support_train
+Aaj delivery honi thi OD60892 ki par koi update nhi mila jaldi kro 🚚,Order Tracking,0,support_train
+Kisi ne mera email change kar diya hai account hack lag rha,Account & Access,4,support_train
+"Wrong item delivered for __OID__OD-66286__, exchange ya refund chahiye ASAP jaldi kro",Refund & Return,1,support_train
+Delivery boy ne call nhi kiya aur TRK15851 delayed dikha rha hai,Order Tracking,0,support_train
+EMI option work nhi kar rha checkout pe card payment failed 💸,Billing & Payment,2,support_train
+Phone number update karna hai profile me par error aa rha 😰,Account & Access,4,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP 😰",Account & Access,4,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Refund processed dikha rha h par bank me paise nhi aaye INV88972 👎,Refund & Return,1,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD77166 👎,Refund & Return,1,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+"Hello Karan this side , bulk corporate order ka process kya he",General Inquiry,5,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Store timing aur customer care helpline number bata do pls jaldi kro,General Inquiry,5,support_train
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+What is the warranty period for electronics sold here ✨,General Inquiry,5,support_train
+Where is my parcel INV-45627 shipped to Mumbai last week jaldi kro,Order Tracking,0,support_train
+Hi ky aap Mumbai me same day delivery karte ho,General Inquiry,5,support_train
+Bhai mera order TRK-66147 abhi tak deliver nhi hua 😡 📦,Order Tracking,0,support_train
+Double charge hua hai TRK38401 ka wallet me wapas dalo jaldi 😡,Billing & Payment,2,support_train
+Payment failed ho gaya par Pooja ke card se amount debit ho gaya 💸,Billing & Payment,2,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Reset password email spam me bhi nhi mila Rohan ko,Account & Access,4,support_train
+Delivery boy ne call nhi kiya aur INV-20214 delayed dikha rha hai,Order Tracking,0,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+"Charged twice via UPI for __OID__INV-43568__, please reverse extra amount",Billing & Payment,2,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+pymnt failed ho gaya par Arjun ke card se amount debit ho gaya,Billing & Payment,2,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h 🐛,Technical Support,3,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe yaar 🔑,Account & Access,4,support_train
+Kya COD cash on delivery available hai Jaipur pincode pe,General Inquiry,5,support_train
+"Charged twice via UPI for __OID__ORD-39121__, plz reverse extra amount",Billing & Payment,2,support_train
+Cuando llega mi pedido #ORD-8495 a Surat por favor 😡,Order Tracking,0,support_train
+Image upload fail ho rha h review section me bug hai ???,Technical Support,3,support_train
+Invoice me GST galat laga hai for ORD39064 billed to Delhi,Billing & Payment,2,support_train
+Cuando llega mi pedido OD86942 a Indore por favor,Order Tracking,0,support_train
+Quiero devolver mi producto INV28129 y recibir reembolso,Refund & Return,1,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Quiero devolver mi producto ORD72005 y recibir reembolso 💔,Refund & Return,1,support_train
+Aaj delivery honi thi #ORD-74847 ki par koi update nhi mila 😤,Order Tracking,0,support_train
+Mere account se double paisa kat gaya order OD68413 pe jaldi kro 💸,Billing & Payment,2,support_train
+Membership renewal benefits kya kya hain bataiye 👋,General Inquiry,5,support_train
+Order INV-50426 tracking link not updating since 3 days 😡 📦,Order Tracking,0,support_train
+Mera packet INV-26941 Jaipur hub pe stuck hai kab aayega 😡,Order Tracking,0,support_train
+"Wrong item delivered for __OID__#TRK-66632__, exchange ya refund chahiye ASAP 💔",Refund & Return,1,support_train
+Membership renewal benefits kya kya hain bataiye,General Inquiry,5,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK25439,Billing & Payment,2,support_train
+Invoice me GST galat laga he for ORD85190 billed to Surat,Billing & Payment,2,support_train
+Website throwing 500 error when Karan tries to upload receipt for INV-54909,Technical Support,3,support_train
+App bar bar crash ho rha he checkout karte waqt 😤,Technical Support,3,support_train
+Refund processed dikha rha h par bank me paise nhi aaye INV36011 ASAP !!,Refund & Return,1,support_train
+Do you ship internationally outside India or only domestic 🙂,General Inquiry,5,support_train
+"Hey I am Anjali from __LOC__Bangalore__, pls check status of ORD72786 jaldi kro 😤",Order Tracking,0,support_train
+"Hey I am Anjali from __LOC__Kolkata__, pls chk status of ORD-15939 😤",Order Tracking,0,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+"Hello Neha this side , bulk corporate order ka process kya he ❓",General Inquiry,5,support_train
+Gift wrap option milta he kya checkout ke time,General Inquiry,5,support_train
+Quality bahut kharab hai TRK-79378 ka mujhe full refund chahiye,Refund & Return,1,support_train
+I want to return damaged item from #INV-61593 and get money back,Refund & Return,1,support_train
+"Product toota hua mila Surat me , Amit here pls initiate return for OD50946",Refund & Return,1,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya ORD-52777 yaar,Billing & Payment,2,support_train
+Mera return pickup ho gaya INV-22331 par refund pending h,Refund & Return,1,support_train
+"This game makes you do the same things over and over, it never holds my son's attention long enough to get to the next level. There is no choice of games you have to do every thing in order. We have another Rescue Heroes game and both my boys 3 and 6 love it, but this one is a dog!",General Inquiry,5,weak_marc
+acct temporarily suspended dikha rha bina kisi reason ke 🔑,Account & Access,4,support_train
+Uploading my iPod for tht drive back to the O tomorrow,Technical Support,3,weak_tweeteval
+kya COD cash on delivery available he Noida pincode pe,General Inquiry,5,support_train
+"Product toota hua mila Surat me , Rohan here pls initiate return for #TRK-46952",Refund & Return,1,support_train
+I want to return damaged item from ORD-54794 and get money back,Refund & Return,1,support_train
+"Forgot password link expired , Anjali from Noida locked out 😰",Account & Access,4,support_train
+Phone number update karna he profile me par error aa rha,Account & Access,4,support_train
+App bar bar crash ho rha hai checkout karte waqt !! 📱,Technical Support,3,support_train
+Kisi ne mera email change kar diya hai acc hack lag rha,Account & Access,4,support_train
+"Hey I am Vikram from __LOC__Jaipur__, pls check status of #INV-69730 jaldi kro",Order Tracking,0,support_train
+Quality bahut kharab hai #INV-91697 ka mujhe full refund chahiye 😠,Refund & Return,1,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Membership renewal benefits ky kya hain bataiye,General Inquiry,5,support_train
+App bar bar crash ho rha h checkout karte waqt 📦 📱,Technical Support,3,support_train
+Bhai TRK13065 ka refund abhi tak nhi aaya paise wapas karo 📦,Refund & Return,1,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha 📱,Technical Support,3,support_train
+Mera return pickup ho gaya #OD-70628 par refund pending hai 😡,Refund & Return,1,support_train
+Hi kya aap Bangalore me same day delivery karte ho 🙂,General Inquiry,5,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe,Account & Access,4,support_train
+Kisi ne mera email change kar diya hai acc hack lag rha ASAP !!,Account & Access,4,support_train
+What is the warranty period for electronics sold here !!,General Inquiry,5,support_train
+Invoice me GST galat laga h for INV42058 billed to Mumbai,Billing & Payment,2,support_train
+"Product toota hua mila Pune me , Pooja here pls initiate return for ORD-81353",Refund & Return,1,support_train
+Mera return pickup ho gaya #INV-82425 par refund pending h 👎,Refund & Return,1,support_train
+Kya COD cash on delivery available hai Noida pincode pe,General Inquiry,5,support_train
+Invoice me GST galat laga h for #TRK-40682 billed to Lucknow 😱,Billing & Payment,2,support_train
+"Hello Amit this side , bulk corporate order ka process kya h 👋",General Inquiry,5,support_train
+Do you ship internationally outside India or only domestic,General Inquiry,5,support_train
+Where is my parcel TRK28291 shipped to Surat last week !! 😡,Order Tracking,0,support_train
+Mera return pickup ho gaya ORD-89166 par refund pending he,Refund & Return,1,support_train
+Website throwing 500 error when Sneha tries to upload receipt for INV27656 ASAP !! 😤,Technical Support,3,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya #INV-96713,Billing & Payment,2,support_train
+Quiero devolver mi producto TRK-40366 y recibir reembolso !!,Refund & Return,1,support_train
+Track page blank dikha rha hai OD-17474 open karne pe,Technical Support,3,support_train
+Order TRK43611 tracking link not updating since 3 days 📦,Order Tracking,0,support_train
+Track page blank dikha rha hai #TRK-90106 open karne pe 📱,Technical Support,3,support_train
+I ordered this DVD and received a substitute I never received the DVD I ordered from Importcds (the Vendor). I contacted them and did not recieve any feedback. I can't rate a DVD I have never seen. I didn't bother to send it back because it would have cost me more that I orginally paid for it. In th,General Inquiry,5,weak_marc
+La aplicacion se cierra sola cuando abro el carrito 😤,Technical Support,3,support_train
+Quality bahut kharab hai TRK-6759 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Two factor authentication code invalid bol rha h baar baar 😰,Account & Access,4,support_train
+I want to return damaged item from OD46465 and get money back,Refund & Return,1,support_train
+Account temporarily suspended dikha rha bina kisi reason ke 😰,Account & Access,4,support_train
+Cuando llega mi pedido TRK-13951 a Bangalore por favor 😡,Order Tracking,0,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Delivery boy ne call nhi kiya aur ORD-30881 delayed dikha rha hai ASAP !!,Order Tracking,0,support_train
+acct temporarily suspended dikha rha bina kisi reason ke 🔑,Account & Access,4,support_train
+Hi kya aap Pune me same day delivery karte ho ✨,General Inquiry,5,support_train
+Membership renewal benefits kya kya hain bataiye jaldi kro,General Inquiry,5,support_train
+Do you ship internationally outside India or only domestic ✨,General Inquiry,5,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya ORD74036,Billing & Payment,2,support_train
+Kisi ne mera email change kar diya hai account hack lag rha,Account & Access,4,support_train
+Invoice me GST galat laga hai for #TRK-74282 billed to Lucknow,Billing & Payment,2,support_train
+Quality bahut kharab he #OD-11500 ka mujhe full refund chahiye 😠,Refund & Return,1,support_train
+"Charged twice via UPI for __OID__ORD-78918__, plz reverse extra amount yaar 😱",Billing & Payment,2,support_train
+"Product toota hua mila Lucknow me , Pooja here pls initiate return for INV-37593",Refund & Return,1,support_train
+Delivery boy ne call nhi kiya aur #TRK-76125 delayed dikha rha hai,Order Tracking,0,support_train
+Bhai mera order ORD-22312 abhi tak deliver nhi hua 😤 jaldi kro 😡,Order Tracking,0,support_train
+"Forgot password link expired , Karan from Pune locked out",Account & Access,4,support_train
+"Wrong item delivered for __OID__#INV-37619__, exchange ya refund chahiye ASAP ASAP !! 😠",Refund & Return,1,support_train
+"Forgot password link expired , Priya from Pune locked out ??? 😰",Account & Access,4,support_train
+Website throwing 500 error when Anjali tries to upload receipt for ORD18042 😤,Technical Support,3,support_train
+Track page blank dikha rha he INV11741 open karne pe,Technical Support,3,support_train
+Membership renewal benefits ky kya hain bataiye ✨,General Inquiry,5,support_train
+La aplicacion se cierra sola cuando abro el carrito 🐛,Technical Support,3,support_train
+"Hey I am Divya from __LOC__Mumbai__, pls chk status of TRK10150 🚚",Order Tracking,0,support_train
+"Charged twice via UPI for __OID__OD-91245__, please reverse extra amount",Billing & Payment,2,support_train
+Mere account se double paisa kat gaya order OD-26395 pe 😡,Billing & Payment,2,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+#Vbnss Daily Digit: Exchanges lost $1 mln a day - Oct 31 - NYSE\u002c Nasdaq\u002c and the CBOE each lost about $1 million in ...,Refund & Return,1,weak_tweeteval
+Quality bahut kharab h TRK-39090 ka mujhe full refund chahiye !! 😡,Refund & Return,1,support_train
+Mera return pickup ho gaya #ORD-49034 par refund pending he,Refund & Return,1,support_train
+Cuando llega mi pedido #INV-78194 a Jaipur por favor,Order Tracking,0,support_train
+Delivery boy ne call nhi kiya aur OD31580 delayed dikha rha he,Order Tracking,0,support_train
+Mere acc se double paisa kat gaya order INV-49138 pe 😱,Billing & Payment,2,support_train
+"Hey I am Amit from __LOC__Bangalore__, pls check status of INV15437 yaar 🚚",Order Tracking,0,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h !!,Technical Support,3,support_train
+Reset password email spam me bhi nhi mila Rahul ko,Account & Access,4,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Image upload fail ho rha h review section me bug hai 😤,Technical Support,3,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Quality bahut kharab hai OD-5503 ka mujhe full refund chahiye 💔,Refund & Return,1,support_train
+Double charge hua hai #INV-64053 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+Membership renewal benefits kya ky hain bataiye ✨,General Inquiry,5,support_train
+Checkout button freeze ho jata he android app me pls fix,Technical Support,3,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Where is my parcel #ORD-91508 shipped to Mumbai last week !!,Order Tracking,0,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Invoice me GST galat laga hai for #TRK-56003 billed to __LOC__Bangalore__!!,Billing & Payment,2,support_train
+Mere account se double paisa kat gaya order #INV-85510 pe 📦 yaar,Billing & Payment,2,support_train
+"Hey I am Anjali from __LOC__Kolkata__, pls check status of INV43885 ASAP !!",Order Tracking,0,support_train
+Aaj delivery honi thi INV-8291 ki par koi update nhi mila jaldi kro,Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke 😡,Account & Access,4,support_train
+"In two of the episodes, the word ""shut up"" is used. My son is three years old and instantly picked up on it, repeated it, and told me it was a bad word, but that James and Duck (the trains) had said it. I would stay away from this one, especially if you have young, impressionable youngsters. I gave ",Billing & Payment,2,weak_marc
+Delivery boy ne call nhi kiya aur OD55959 delayed dikha rha hai ASAP !!,Order Tracking,0,support_train
+"Product toota hua mila Noida me , Rahul here pls initiate return for #INV-49426 ??? 👎",Refund & Return,1,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦,Account & Access,4,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+Mera packet TRK-64078 Delhi hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Track page blank dikha rha hai TRK86846 open karne pe,Technical Support,3,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar !! 🔒,Account & Access,4,support_train
+Cuando llega mi pedido ORD66050 a Surat por favor ???,Order Tracking,0,support_train
+Cuando llega mi pedido #INV-40145 a Indore por favor,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye INV-89688 ASAP !!,Refund & Return,1,support_train
+"Product toota hua mila Jaipur me , Amit here pls initiate return for __OID__TRK-53713__!!",Refund & Return,1,support_train
+App bar bar crash ho rha hai checkout karte waqt 😤,Technical Support,3,support_train
+Reset password email spam me bhi nhi mila Amit ko 🔑,Account & Access,4,support_train
+payment failed ho gaya par Priya ke card se amount debit ho gaya,Billing & Payment,2,support_train
+"Molly Myers, in her review of ""My Name is Rachel Corrie,"" describes the ISM as ""an organization dedicated to non-violence."" This is radical left-wing propaganda: ISM offices have regularly been used to hide terrorists and their weapons, ISM ""pacifists"" regularly throw rocks at IDF soldiers, and they",Technical Support,3,weak_marc
+Mere acc se double paisa kat gaya order INV45804 pe 📦 😱,Billing & Payment,2,support_train
+"Hey I am Vikram from __LOC__Pune__, pls check status of OD-2614",Order Tracking,0,support_train
+"I did not know this was the audio cd of the game, I thought it could be used on the playstation. Maybe the other guys are from the US or somewhere where it is actually easy to get the game,and play it,but this was all in japanese and was not compatible with my machine. I am deeply disappointed as i ",General Inquiry,5,weak_marc
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+Mon paiement a ete debite deux fois pour OD-21120 💸,Billing & Payment,2,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Website throwing 500 error when Neha tries to upload receipt for #INV-84243,Technical Support,3,support_train
+Kisi ne mera email change kar diya hai account hack lag rha 🔒,Account & Access,4,support_train
+Mera packet #OD-62617 Mumbai hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Delivery boy ne call nhi kiya aur ORD26954 delayed dikha rha hai,Order Tracking,0,support_train
+Delivery boy ne call nhi kiya aur ORD79569 delayed dikha rha hai,Order Tracking,0,support_train
+Mere acct se double paisa kat gaya order ORD31726 pe 📦 😡,Billing & Payment,2,support_train
+Delivery boy ne call nhi kiya aur #TRK-65113 delayed dikha rha hai jaldi kro 😡,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye OD14703,Refund & Return,1,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD-80948 jaldi kro,Refund & Return,1,support_train
+"Product toota hua mila Mumbai me , Anjali here pls initiate return for #ORD-73497",Refund & Return,1,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 😤,Account & Access,4,support_train
+Order #OD-75473 tracking link not updating since 3 days 😤,Order Tracking,0,support_train
+Delivery boy ne call nhi kiya aur INV-22444 delayed dikha rha hai,Order Tracking,0,support_train
+What is the warranty period for electronics sold here 🙂,General Inquiry,5,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya OD-9972,Billing & Payment,2,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+"Product toota hua mila Delhi me , Rahul here pls initiate return for #ORD-11892",Refund & Return,1,support_train
+"Hello Sneha this side , bulk corporate order ka process kya hai",General Inquiry,5,support_train
+payment failed ho gaya par Amit ke card se amount debit ho gaya,Billing & Payment,2,support_train
+EMI option work nhi kar rha checkout pe card pymnt failed,Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt 😡 🐛,Technical Support,3,support_train
+Hi kya aap Lucknow me same day delivery karte ho,General Inquiry,5,support_train
+Reset password email spam me bhi nhi mila Vikram ko 😰,Account & Access,4,support_train
+Phone number update karna hai profile me par error aa rha 😰,Account & Access,4,support_train
+Refund processed dikha rha h par bank me paise nhi aaye OD34862,Refund & Return,1,support_train
+Double charge hua hai TRK-54332 ka wallet me wapas dalo jaldi 😡,Billing & Payment,2,support_train
+"Forgot password link expired , Vikram from Indore locked out",Account & Access,4,support_train
+Mere account se double paisa kat gaya order TRK26662 pe !!,Billing & Payment,2,support_train
+Bhai #ORD-80776 ka refund abhi tak nhi aaya paise wapas karo 😤 😡,Refund & Return,1,support_train
+Delivery boy ne call nhi kiya aur TRK-10105 delayed dikha rha hai 😡,Order Tracking,0,support_train
+Aaj delivery honi thi OD14437 ki par koi update nhi mila,Order Tracking,0,support_train
+Invoice me GST galat laga hai for #OD-29896 billed to Kolkata,Billing & Payment,2,support_train
+App bar bar crash ho rha hai checkout karte waqt 📦 🤦,Technical Support,3,support_train
+Double charge hua hai TRK-91839 ka wallet me wapas dalo jaldi,Billing & Payment,2,support_train
+"Charged twice via UPI for __OID__OD92346__, please reverse extra amount",Billing & Payment,2,support_train
+Hi kya aap Jaipur me same day delivery karte ho ASAP !!,General Inquiry,5,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train
+Bhai mera order ORD63563 abhi tak deliver nhi hua 📦,Order Tracking,0,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 😡 🔒,Account & Access,4,support_train
+"Product toota hua mila Lucknow me , Anjali here pls initiate return for OD65500 jaldi kro 👎",Refund & Return,1,support_train
+Track page blank dikha rha hai #INV-29336 open karne pe 🤦,Technical Support,3,support_train
+Payment failed ho gaya par Pooja ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+App bar bar crash ho rha he checkout karte waqt 📦,Technical Support,3,support_train
+Mon paiement a ete debite deux fois pour OD60917,Billing & Payment,2,support_train
+Order INV-15003 tracking link not updating since 3 days 😡,Order Tracking,0,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP",Account & Access,4,support_train
+"Product toota hua mila Jaipur me , Karan here pls initiate return for OD66758",Refund & Return,1,support_train
+Where is my parcel INV21706 shipped to Kolkata last week,Order Tracking,0,support_train
+"I admit that I bought this album for the title track alone. After all, had that been the only good track on this CD I still would have felt that it was worth my money.But the title track is just the beginning for this fine country offering by John Michael Montgomery. I found myself listening to and ",General Inquiry,5,weak_marc
+Image upload fail ho rha h review section me bug hai 📱,Technical Support,3,support_train
+Mera packet ORD51370 Surat hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Mere account se double paisa kat gaya order ORD51551 pe 📦,Billing & Payment,2,support_train
+"When I got this book, I wasn't expecting much, but man was I wrong! I loved this book! Now I may not usually be tied in by a man with long blond hair wearing a kilt, but the authors really made Colin into this enchanting Highlander. Tess is a very soft heroine. While she sometimes seems too guillibl",General Inquiry,5,weak_marc
+Bhai TRK43270 ka refund abhi tak nhi aaya paise wapas karo 😤 jaldi kro,Refund & Return,1,support_train
+Sarah Palin is set to return with an uproarious new stand-up special premiering this Saturday night on HBO,Refund & Return,1,weak_tweeteval
+Invoice me GST galat laga hai for ORD-29977 billed to Noida ASAP !! 💳,Billing & Payment,2,support_train
+kya COD cash on delivery available h Kolkata pincode pe ✨,General Inquiry,5,support_train
+Reset password email spam me bhi nhi mila Amit ko,Account & Access,4,support_train
+Image upload fail ho rha h review section me bug hai,Technical Support,3,support_train
+Website throwing 500 error when Pooja tries to upload receipt for OD36694 ASAP !!,Technical Support,3,support_train
+Delivery boy ne call nhi kiya aur INV70461 delayed dikha rha h 📦,Order Tracking,0,support_train
+"Forgot password link expired , Pooja from Surat locked out",Account & Access,4,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+What is the warranty period for electronics sold here 🙂,General Inquiry,5,support_train
+Payment failed ho gaya par Karan ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Invoice me GST galat laga hai for INV-29563 billed to Jaipur ASAP !!,Billing & Payment,2,support_train
+Double charge hua hai #ORD-99480 ka wallet me wapas dalo jaldi 💸,Billing & Payment,2,support_train
+"Hello Priya this side , bulk corporate order ka process kya hai",General Inquiry,5,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+kya COD cash on delivery available he Surat pincode pe 🙂,General Inquiry,5,support_train
+Mera packet TRK-78058 Kolkata hub pe stuck hai kab aayega,Order Tracking,0,support_train
+Where is my parcel INV37856 shipped to Delhi last week,Order Tracking,0,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha yaar,Technical Support,3,support_train
+Order #INV-86620 tracking link not updating since 3 days,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye __OID__#ORD-94919__!!,Refund & Return,1,support_train
+Aaj delivery honi thi ORD-58782 ki par koi update nhi mila,Order Tracking,0,support_train
+Bhai INV80202 ka refund abhi tak nhi aaya paise wapas karo 😤,Refund & Return,1,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦,Account & Access,4,support_train
+Phone number update karna hai profile me par error aa rha !! 😡,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card payment failed,Billing & Payment,2,support_train
+Quality bahut kharab he OD46320 ka mujhe full refund chahiye 👎,Refund & Return,1,support_train
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+I want to return damaged item from TRK-90116 and get money back 😠,Refund & Return,1,support_train
+Where is my parcel INV-79406 shipped to Jaipur last week,Order Tracking,0,support_train
+Account temporarily suspended dikha rha bina kisi reason ke 🔑,Account & Access,4,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Payment failed ho gaya par Arjun ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Track page blank dikha rha he INV-35135 open karne pe,Technical Support,3,support_train
+Where is my parcel ORD33374 shipped to Delhi last week 😡,Order Tracking,0,support_train
+Quality bahut kharab hai TRK-49824 ka mujhe full refund chahiye 😡,Refund & Return,1,support_train
+Payment failed ho gaya par Karan ke card se amount debit ho gaya jaldi kro 💳,Billing & Payment,2,support_train
+Membership renewal benefits kya ky hain bataiye ✨,General Inquiry,5,support_train
+Checkout button freeze ho jata hai android app me pls fix 😤,Technical Support,3,support_train
+Refund processed dikha rha h par bank me paise nhi aaye ORD-72786 jaldi kro 👎,Refund & Return,1,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Aaj delivery honi thi TRK-98557 ki par koi update nhi mila 😡,Order Tracking,0,support_train
+Website throwing 500 error when Anjali tries to upload receipt for TRK-83945 jaldi kro,Technical Support,3,support_train
+"Forgot password link expired , Anjali from Noida locked out",Account & Access,4,support_train
+"Wrong item delivered for __OID__ORD28938__, exchange ya refund chahiye ASAP 😠",Refund & Return,1,support_train
+I want to return damaged item from #INV-8199 and get money back 😠,Refund & Return,1,support_train
+App bar bar crash ho rha h checkout karte waqt 📦 😤,Technical Support,3,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Delivery boy ne call nhi kiya aur OD91948 delayed dikha rha hai 🚚,Order Tracking,0,support_train
+Refund processed dikha rha h par bank me paise nhi aaye #ORD-54153,Refund & Return,1,support_train
+Mera return pickup ho gaya OD-76172 par refund pending hai 👎,Refund & Return,1,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+Delivery boy ne call nhi kiya aur INV-50257 delayed dikha rha hai,Order Tracking,0,support_train
+"Wrong item delivered for __OID__OD23651__, exchange ya refund chahiye ASAP yaar",Refund & Return,1,support_train
+Hi kya aap Jaipur me same day delivery karte ho jaldi kro 🙂,General Inquiry,5,support_train
+Quiero devolver mi producto #ORD-11737 y recibir reembolso ???,Refund & Return,1,support_train
+"Product toota hua mila Noida me , Vikram here pls initiate return for #INV-72896",Refund & Return,1,support_train
+Hi kya aap Delhi me same day delivery karte ho 👋,General Inquiry,5,support_train
+Order #INV-16995 tracking link not updating since 3 days 😡 ??? 😤,Order Tracking,0,support_train
+Kya COD cash on delivery available hai Lucknow pincode pe,General Inquiry,5,support_train
+Mon paiement a ete debite deux fois pour TRK-27399 😡,Billing & Payment,2,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya #ORD-48442,Billing & Payment,2,support_train
+Payment failed ho gaya par Karan ke card se amount debit ho gaya 😡,Billing & Payment,2,support_train
+acct temporarily suspended dikha rha bina kisi reason ke,Account & Access,4,support_train
+Mera return pickup ho gaya OD-91652 par refund pending h,Refund & Return,1,support_train
+"Forgot password link expired , Divya from Delhi locked out",Account & Access,4,support_train
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+Mera return pickup ho gaya OD34451 par refund pending hai,Refund & Return,1,support_train
+Quiero devolver mi producto #TRK-32531 y recibir reembolso,Refund & Return,1,support_train
+"Forgot password link expired , Priya from Indore locked out",Account & Access,4,support_train
+Store timing aur customer care helpline number bata do pls ??? ❓,General Inquiry,5,support_train
+Mon paiement a ete debite deux fois pour OD51231,Billing & Payment,2,support_train
+Track page blank dikha rha he INV-99190 open karne pe,Technical Support,3,support_train
+Track page blank dikha rha hai TRK54450 open karne pe 🤦,Technical Support,3,support_train
+Mera account login nhi ho rha OTP hi nhi aa rha phone pe 📦 yaar,Account & Access,4,support_train
+Mera packet ORD-7202 Mumbai hub pe stuck he kab aayega,Order Tracking,0,support_train
+Invoice me GST galat laga he for INV99420 billed to Mumbai,Billing & Payment,2,support_train
+Track page blank dikha rha he INV34149 open karne pe jaldi kro 🐛,Technical Support,3,support_train
+Kisi ne mera email change kar diya hai account hack lag rha 😡,Account & Access,4,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+Quality bahut kharab hai ORD-47618 ka mujhe full refund chahiye !!,Refund & Return,1,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya __OID__#INV-26036__!! 💳,Billing & Payment,2,support_train
+"Product toota hua mila Kolkata me , Rahul here pls initiate return for INV-55882",Refund & Return,1,support_train
+@user most if not all of the sept 11th terrorists were from saudi arabia. they are part of the problem.,Technical Support,3,weak_tweeteval
+Delivery boy ne call nhi kiya aur #OD-90473 delayed dikha rha hai jaldi kro,Order Tracking,0,support_train
+"Hey I am Divya from __LOC__Pune__, pls check status of #ORD-27253",Order Tracking,0,support_train
+Payment failed ho gaya par Anjali ke card se amount debit ho gaya,Billing & Payment,2,support_train
+Checkout button freeze ho jata h android app me pls fix 🤦,Technical Support,3,support_train
+App bar bar crash ho rha hai checkout karte waqt,Technical Support,3,support_train
+"Charged twice via UPI for __OID__ORD3002__, please reverse extra amount 💸",Billing & Payment,2,support_train
+Website throwing 500 error when Rohan tries to upload receipt for ORD-25274 📱,Technical Support,3,support_train
+"My daughter needed this book for school and specifically needed an edition with the custom house. We ""looked inside this book"" on line and it shows that it includes the custom house. When the book arrived, it did not include the custom house. Very disappointed as we took the time to check and she ne",Order Tracking,0,weak_marc
+Store timing aur customer care helpline number bata do pls,General Inquiry,5,support_train
+Mon paiement a ete debite deux fois pour INV-10873,Billing & Payment,2,support_train
+Membership renewal benefits kya kya hain bataiye 🙂,General Inquiry,5,support_train
+"Wrong item delivered for __OID__#TRK-16161__, exchange ya refund chahiye ASAP",Refund & Return,1,support_train
+Website throwing 500 error when Priya tries to upload receipt for TRK-29173 🤦,Technical Support,3,support_train
+Two factor authentication code invalid bol rha h baar baar,Account & Access,4,support_train
+EMI option work nhi kar rha checkout pe card pymnt failed,Billing & Payment,2,support_train
+Mere account se double paisa kat gaya order ORD-20021 pe 😡 yaar,Billing & Payment,2,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+Quality bahut kharab hai #INV-83995 ka mujhe full refund chahiye,Refund & Return,1,support_train
+Checkout button freeze ho jata hai android app me pls fix,Technical Support,3,support_train
+Where is my parcel ORD-52940 shipped to Kolkata last week,Order Tracking,0,support_train
+Gift wrap option milta hai kya checkout ke time,General Inquiry,5,support_train
+"No puedo iniciar sesion en mi cuenta , no llega el codigo OTP ???",Account & Access,4,support_train
+Website throwing 500 error when Pooja tries to upload receipt for #OD-50439 📱,Technical Support,3,support_train
+Mere account se double paisa kat gaya order OD-76283 pe 😤 💸,Billing & Payment,2,support_train
+Cashback coupon apply nhi hua aur full amount kat gaya TRK1905,Billing & Payment,2,support_train
+App update ke baad bahut slow chal rha h aur hang ho rha,Technical Support,3,support_train
+I want to return damaged item from OD8012 and get money back yaar,Refund & Return,1,support_train
+What is the warranty period for electronics sold here ✨,General Inquiry,5,support_train
+"Hey I am Vikram from __LOC__Lucknow__, pls check status of INV74645 🚚",Order Tracking,0,support_train
+Double charge hua h ORD-60826 ka wallet me wapas dalo jaldi jaldi kro 💸,Billing & Payment,2,support_train
+Aaj delivery honi thi INV-95262 ki par koi update nhi mila 🚚,Order Tracking,0,support_train
+Kya COD cash on delivery available hai Lucknow pincode pe,General Inquiry,5,support_train
+"My four year old daughter loves everything Barbie and loves the Rapunzel movie. This game is tons of fun, even for a 42 year old. We love playing it together. We love decorating all the rooms and finding the gems. What even better is, she can play it alone and I get some me time!",General Inquiry,5,weak_marc
+Bhai OD-43285 ka refund abi tak nhi aaya paise wapas karo,Refund & Return,1,support_train
+Phone number update karna hai profile me par error aa rha 🔑,Account & Access,4,support_train
+"Hotel Babylon is not just good TV...it's great TV!!!! The show features some incredible acting from Tamzin Outhwaite (formerly of EastEnders, a BBC soap) and Max Beesley (from the ill-fated movie ""Glitter"" starring Mariah Carey). The show could make for a great drama series, but I felt that it is a ",General Inquiry,5,weak_marc
+La aplicacion se cierra sola cuando abro el carrito,Technical Support,3,support_train
+Track page blank dikha rha hai #INV-65699 open karne pe ???,Technical Support,3,support_train
+Kisi ne mera email change kar diya he acc hack lag rha,Account & Access,4,support_train
+Cuando llega mi pedido ORD96823 a Mumbai por favor 🚚,Order Tracking,0,support_train
+"This game is pretty exciting and it is very nice and it is really creative and one of a kind. The only bad thing is that there is only one ""castle"" for the kids to ""decorate"" and once you are done with the whole castle that is basically it. You either have to create a new username for yourself to do",General Inquiry,5,weak_marc
+What is the warranty period for electronics sold here,General Inquiry,5,support_train
+"Charged twice via UPI for __OID__INV-31871__, pls reverse extra amount",Billing & Payment,2,support_train
+Notifications nhi aa rhe aur dark mode glitch kar rha h,Technical Support,3,support_train

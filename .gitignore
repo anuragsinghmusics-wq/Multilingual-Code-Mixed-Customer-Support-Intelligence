@@ -1,0 +1,26 @@
+# Large model binaries (>100 MB GitHub limit) — regenerate via Kaggle notebook
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+artifacts/fasttext.model
+artifacts/*/tokenizer.json
+
+# Python & local environment artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Kaggle export metadata & personal scratch/chat logs
+__results___files/
+__huggingface_repos__.json
+kaggle_local_run/
+chat_export.md
+.DS_Store
+Thumbs.db

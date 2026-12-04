@@ -1,0 +1,17 @@
+{
+  "transformer_model": "XLM-RoBERTa",
+  "baseline_model": "TF-IDF + LogReg",
+  "transformer_f1": 0.9257,
+  "baseline_f1": 0.7895,
+  "observed_f1_delta": 0.1362,
+  "ci_95": [
+    0.0876,
+    0.1889
+  ],
+  "p_value": 0.0,
+  "n_bootstrap": 10000,
+  "ner_hmm_f1": 0.6906,
+  "ner_xlmr_f1": 0.969,
+  "bouncer_threshold": 63.45,
+  "bouncer_accuracy": 1.0
+}

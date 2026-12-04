@@ -1,0 +1,5 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1
+XLM-RoBERTa,0.925,0.9349,0.925,0.9257
+mBERT,0.8111,0.854,0.8111,0.8071
+TF-IDF + LogReg,0.7917,0.8348,0.7917,0.7895
+FastText + LogReg,0.7694,0.8147,0.7694,0.7674

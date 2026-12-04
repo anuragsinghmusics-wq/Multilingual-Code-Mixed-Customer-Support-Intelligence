@@ -1,0 +1,28 @@
+{
+  "intent_labels": [
+    "Order Tracking",
+    "Refund & Return",
+    "Billing & Payment",
+    "Technical Support",
+    "Account & Access",
+    "General Inquiry"
+  ],
+  "routing_map": {
+    "Order Tracking": "Shipping Dept.",
+    "Refund & Return": "Returns & Refunds Dept.",
+    "Billing & Payment": "Billing Dept.",
+    "Technical Support": "Tech Support Dept.",
+    "Account & Access": "Account Security Dept.",
+    "General Inquiry": "General Support Dept."
+  },
+  "ner_tags": [
+    "O",
+    "B-ORDER_ID",
+    "I-ORDER_ID",
+    "B-LOC",
+    "I-LOC",
+    "B-PER",
+    "I-PER"
+  ],
+  "best_classifier": "XLM-RoBERTa"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "status": "VALID",
+    "language": "Hinglish",
+    "cleaned_text": "Mera order ORD-9981 abhi tak deliver nhi hua! [EMOJI_enraged_face]",
+    "perplexity": 10.59,
+    "intent": "Order Tracking",
+    "confidence": 0.9968,
+    "entities": {
+      "OrderID": [
+        "ORD-9981"
+      ]
+    },
+    "route_to": "Shipping Dept."
+  },
+  {
+    "status": "VALID",
+    "language": "Hinglish",
+    "cleaned_text": "Bhai Rahul ke card se double charge hua hai SHP-4410 ke liye Mumbai se",
+    "perplexity": 12.03,
+    "intent": "Billing & Payment",
+    "confidence": 0.997,
+    "entities": {
+      "OrderID": [
+        "SHP-4410"
+      ],
+      "Location": [
+        "Mumbai"
+      ],
+      "Person": [
+        "Rahul"
+      ]
+    },
+    "route_to": "Billing Dept."
+  },
+  {
+    "status": "VALID",
+    "language": "Hinglish",
+    "cleaned_text": "App bar bar crash ho rha h checkout page pe pls fix ASAP",
+    "perplexity": 11.75,
+    "intent": "Technical Support",
+    "confidence": 0.9967,
+    "entities": {},
+    "route_to": "Tech Support Dept."
+  },
+  {
+    "status": "REJECTED_BY_BOUNCER",
+    "raw_text": "asdfghjkl zxcvbnm qwert",
+    "perplexity": 192.98,
+    "reason": "Input appears to be gibberish / keyboard mash or empty."
+  }
+]
