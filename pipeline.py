@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import pickle
 import re
 import time
@@ -293,6 +294,27 @@ def _decode_bio_entities(words: list[str], word_tags: list[str], raw_text: str) 
     return {k: v for k, v in entities.items() if v}
 
 
+def _has_model_checkpoint(model_dir: Path) -> bool:
+    """Return True if a Hugging Face weights file exists in ``model_dir``."""
+    if not model_dir.is_dir():
+        return False
+    weight_files = (
+        "model.safetensors",
+        "pytorch_model.bin",
+        "model.safetensors.index.json",
+        "pytorch_model.bin.index.json",
+    )
+    return any((model_dir / fname).is_file() for fname in weight_files)
+
+
+def _has_tokenizer_files(model_dir: Path) -> bool:
+    """Return True if tokenizer vocabulary/data files exist in ``model_dir``."""
+    if not model_dir.is_dir():
+        return False
+    tok_files = ("tokenizer.json", "sentencepiece.bpe.model", "vocab.txt", "spiece.model")
+    return any((model_dir / fname).is_file() for fname in tok_files)
+
+
 class SupportIntelligencePipeline:
     """End-to-end multilingual & code-mixed customer support inference engine."""
 
@@ -300,6 +322,8 @@ class SupportIntelligencePipeline:
         self,
         artifact_dir: Path | str | None = None,
         device: str | torch.device | None = None,
+        hf_intent_repo: str | None = None,
+        hf_ner_repo: str | None = None,
     ) -> None:
         self.project_dir = DEFAULT_PROJECT_DIR
         self.artifact_dir = Path(artifact_dir) if artifact_dir else self.project_dir / "artifacts"
@@ -325,38 +349,75 @@ class SupportIntelligencePipeline:
         self.tfidf_vectorizer = _load_pickle_artifact(self.artifact_dir / "tfidf_vectorizer.pkl")
         self.tfidf_clf = _load_pickle_artifact(self.artifact_dir / "tfidf_logreg.pkl")
 
-        # Stage 4 Transformer NER
-        ner_dir = str(self.artifact_dir / "ner_model")
-        self.ner_tok = AutoTokenizer.from_pretrained(ner_dir, local_files_only=True)
-        self.ner_mdl = AutoModelForTokenClassification.from_pretrained(
-            ner_dir, local_files_only=True
-        ).to(self.device).eval()
+        # Stage 4 Transformer NER (optional when weights are excluded from Git/Cloud)
+        ner_path = self.artifact_dir / "ner_model"
+        ner_hub = hf_ner_repo or os.environ.get("HF_NER_REPO")
+        self.ner_tok: Any = None
+        self.ner_mdl: Any = None
+        if _has_model_checkpoint(ner_path) and _has_tokenizer_files(ner_path):
+            self.ner_tok = AutoTokenizer.from_pretrained(str(ner_path), local_files_only=True)
+            self.ner_mdl = AutoModelForTokenClassification.from_pretrained(
+                str(ner_path), local_files_only=True
+            ).to(self.device).eval()
+        elif ner_hub:
+            self.ner_tok = AutoTokenizer.from_pretrained(ner_hub)
+            self.ner_mdl = AutoModelForTokenClassification.from_pretrained(ner_hub).to(self.device).eval()
 
-        # Stage 5 Primary Intent Transformer (eager attention enabled for heatmap inspection)
-        clf_dir = str(self.artifact_dir / "best_intent_model")
-        self.clf_tok = AutoTokenizer.from_pretrained(clf_dir, local_files_only=True)
-        self.clf_mdl = self._load_seq_classifier(clf_dir, eager_attention=True)
+        # Stage 5 Primary Intent Transformer (optional when weights are excluded from Git/Cloud)
+        clf_path = self.artifact_dir / "best_intent_model"
+        clf_hub = hf_intent_repo or os.environ.get("HF_INTENT_REPO")
+        self.clf_tok: Any = None
+        self.clf_mdl: Any = None
+        if _has_model_checkpoint(clf_path) and _has_tokenizer_files(clf_path):
+            self.clf_tok = AutoTokenizer.from_pretrained(str(clf_path), local_files_only=True)
+            self.clf_mdl = self._load_seq_classifier(str(clf_path), eager_attention=True, local_only=True)
+        elif clf_hub:
+            self.clf_tok = AutoTokenizer.from_pretrained(clf_hub)
+            self.clf_mdl = self._load_seq_classifier(clf_hub, eager_attention=True, local_only=False)
 
         # Lazy-loaded mBERT comparison model
+        mbert_path = self.artifact_dir / "mbert_intent"
+        self.has_mbert: bool = _has_model_checkpoint(mbert_path) and _has_tokenizer_files(mbert_path)
         self._mbert_tok: Any = None
         self._mbert_mdl: Any = None
 
-    def _load_seq_classifier(self, model_dir: str, eager_attention: bool = False) -> Any:
-        kwargs: dict[str, Any] = {"local_files_only": True}
+    @property
+    def has_transformer_intent(self) -> bool:
+        return self.clf_mdl is not None and self.clf_tok is not None
+
+    @property
+    def has_transformer_ner(self) -> bool:
+        return self.ner_mdl is not None and self.ner_tok is not None
+
+    @property
+    def active_intent_model(self) -> str:
+        return self.best_classifier_name if self.has_transformer_intent else "TF-IDF + LogReg (Cloud Lite)"
+
+    @property
+    def active_ner_model(self) -> str:
+        return "XLM-RoBERTa NER" if self.has_transformer_ner else "HMM + Viterbi NER (Cloud Lite)"
+
+    def _load_seq_classifier(
+        self, model_ref: str, eager_attention: bool = False, local_only: bool = True
+    ) -> Any:
+        kwargs: dict[str, Any] = {"local_files_only": local_only}
         if eager_attention:
             kwargs["attn_implementation"] = "eager"
         try:
-            mdl = AutoModelForSequenceClassification.from_pretrained(model_dir, **kwargs)
+            mdl = AutoModelForSequenceClassification.from_pretrained(model_ref, **kwargs)
         except TypeError:
             kwargs.pop("attn_implementation", None)
-            mdl = AutoModelForSequenceClassification.from_pretrained(model_dir, **kwargs)
+            mdl = AutoModelForSequenceClassification.from_pretrained(model_ref, **kwargs)
         return mdl.to(self.device).eval()
 
-    def _ensure_mbert(self) -> None:
+    def _ensure_mbert(self) -> bool:
+        if not self.has_mbert:
+            return False
         if self._mbert_mdl is None:
             mbert_dir = str(self.artifact_dir / "mbert_intent")
             self._mbert_tok = AutoTokenizer.from_pretrained(mbert_dir, local_files_only=True)
-            self._mbert_mdl = self._load_seq_classifier(mbert_dir, eager_attention=False)
+            self._mbert_mdl = self._load_seq_classifier(mbert_dir, eager_attention=False, local_only=True)
+        return True
 
     def tokenize_bpe(self, text: str) -> list[str]:
         """Encode cleaned text using the Stage 1 custom BPE subword tokenizer."""
@@ -384,7 +445,7 @@ class SupportIntelligencePipeline:
         if not words:
             return {}, []
 
-        if use_hmm:
+        if use_hmm or not self.has_transformer_ner:
             word_tags = self.hmm_ner.predict_sentence(words)
         else:
             enc = self.ner_tok(
@@ -446,6 +507,18 @@ class SupportIntelligencePipeline:
         features = self.tfidf_vectorizer.transform([cleaned])
         return self.tfidf_clf.predict_proba(features)[0]
 
+    def predict_intent_probs(
+        self, texts: list[str], clean_inputs: bool = True, batch_size: int = 32
+    ) -> np.ndarray:
+        """Return ``(N, num_intents)`` probabilities from XLM-RoBERTa or TF-IDF fallback."""
+        if self.has_transformer_intent:
+            return self.predict_transformer_probs(
+                texts, batch_size=batch_size, clean_inputs=clean_inputs
+            )
+        prepared = [clean_text(t) if clean_inputs else t for t in texts]
+        features = self.tfidf_vectorizer.transform(prepared)
+        return self.tfidf_clf.predict_proba(features)
+
     def _format_prob_map(self, probs: np.ndarray) -> dict[str, float]:
         return {
             label: round(float(probs[idx]), 4)
@@ -471,11 +544,11 @@ class SupportIntelligencePipeline:
                 res["latency_ms"] = round((time.perf_counter() - t0) * 1000.0, 1)
             return res
 
-        probs = self.predict_transformer_probs([cleaned], clean_inputs=False)[0]
+        probs = self.predict_intent_probs([cleaned], clean_inputs=False)[0]
         pred_id = int(np.argmax(probs))
         intent = self.intent_labels[pred_id]
         confidence = float(probs[pred_id])
-        entities, ner_bio = self.extract_entities(raw_text, use_hmm=False)
+        entities, ner_bio = self.extract_entities(raw_text, use_hmm=not self.has_transformer_ner)
 
         result: dict[str, Any] = {
             "status": "VALID",
@@ -492,26 +565,28 @@ class SupportIntelligencePipeline:
             result["probabilities"] = self._format_prob_map(probs)
             result["ner_bio"] = ner_bio
             result["bpe_tokens"] = self.tokenize_bpe(raw_text)
+            result["intent_model"] = self.active_intent_model
+            result["ner_model"] = self.active_ner_model
             result["latency_ms"] = round((time.perf_counter() - t0) * 1000.0, 1)
         return result
 
     def compare_models(self, raw_text: str, include_mbert: bool = True) -> dict[str, Any]:
-        """Compare XLM-RoBERTa, optional mBERT, TF-IDF, and HMM NER on one ticket."""
+        """Compare available intent classifiers and NER decoders on one ticket."""
         cleaned = clean_text(raw_text)
         comparisons: list[dict[str, Any]] = []
 
-        xlmr_probs = self.predict_transformer_probs([cleaned], clean_inputs=False)[0]
-        xlmr_id = int(np.argmax(xlmr_probs))
-        comparisons.append({
-            "model": self.best_classifier_name,
-            "intent": self.intent_labels[xlmr_id],
-            "confidence": round(float(xlmr_probs[xlmr_id]), 4),
-            "route_to": self.routing_map[self.intent_labels[xlmr_id]],
-            "probabilities": self._format_prob_map(xlmr_probs),
-        })
+        if self.has_transformer_intent:
+            xlmr_probs = self.predict_transformer_probs([cleaned], clean_inputs=False)[0]
+            xlmr_id = int(np.argmax(xlmr_probs))
+            comparisons.append({
+                "model": self.best_classifier_name,
+                "intent": self.intent_labels[xlmr_id],
+                "confidence": round(float(xlmr_probs[xlmr_id]), 4),
+                "route_to": self.routing_map[self.intent_labels[xlmr_id]],
+                "probabilities": self._format_prob_map(xlmr_probs),
+            })
 
-        if include_mbert:
-            self._ensure_mbert()
+        if include_mbert and self._ensure_mbert():
             mbert_probs = self.predict_transformer_probs(
                 [cleaned], model=self._mbert_mdl, tokenizer=self._mbert_tok, clean_inputs=False
             )[0]
@@ -534,22 +609,24 @@ class SupportIntelligencePipeline:
             "probabilities": self._format_prob_map(tfidf_probs),
         })
 
-        xlmr_ent, xlmr_bio = self.extract_entities(raw_text, use_hmm=False)
+        ner_comp: dict[str, Any] = {}
+        if self.has_transformer_ner:
+            xlmr_ent, xlmr_bio = self.extract_entities(raw_text, use_hmm=False)
+            ner_comp["XLM-RoBERTa NER"] = {"entities": xlmr_ent, "bio": xlmr_bio}
         hmm_ent, hmm_bio = self.extract_entities(raw_text, use_hmm=True)
+        ner_comp["HMM + Viterbi NER"] = {"entities": hmm_ent, "bio": hmm_bio}
+
         return {
             "intent_comparisons": comparisons,
-            "ner_comparison": {
-                "XLM-RoBERTa NER": {"entities": xlmr_ent, "bio": xlmr_bio},
-                "HMM + Viterbi NER": {"entities": hmm_ent, "bio": hmm_bio},
-            },
+            "ner_comparison": ner_comp,
         }
 
     def explain_lime(
         self, raw_text: str, num_features: int = 8, num_samples: int = 80
     ) -> dict[str, Any]:
-        """Explain XLM-RoBERTa intent decision with LIME (or leave-one-out fallback)."""
+        """Explain active intent decision with LIME (or leave-one-out fallback)."""
         cleaned = clean_text(raw_text)
-        base_probs = self.predict_transformer_probs([cleaned], clean_inputs=False)[0]
+        base_probs = self.predict_intent_probs([cleaned], clean_inputs=False)[0]
         top_id = int(np.argmax(base_probs))
         top_label = self.intent_labels[top_id]
 
@@ -557,7 +634,7 @@ class SupportIntelligencePipeline:
             explainer = LimeTextExplainer(class_names=self.intent_labels, random_state=42)
             exp = explainer.explain_instance(
                 raw_text,
-                lambda texts: self.predict_transformer_probs(texts, clean_inputs=True),
+                lambda texts: self.predict_intent_probs(texts, clean_inputs=True),
                 num_features=num_features,
                 num_samples=num_samples,
                 labels=(top_id,),
@@ -573,7 +650,7 @@ class SupportIntelligencePipeline:
                 " ".join(words[:i] + words[i + 1 :]) or " " for i in range(len(words))
             ]
             var_probs = (
-                self.predict_transformer_probs(variants, clean_inputs=True)
+                self.predict_intent_probs(variants, clean_inputs=True)
                 if variants
                 else np.empty((0, len(self.intent_labels)))
             )
@@ -587,6 +664,7 @@ class SupportIntelligencePipeline:
 
         return {
             "method": method,
+            "model": self.active_intent_model,
             "predicted_intent": top_label,
             "confidence": round(float(base_probs[top_id]), 4),
             "num_samples": num_samples,
@@ -606,6 +684,17 @@ class SupportIntelligencePipeline:
         Setting ``exclude_special=True`` removes the dominant ``<s>`` / ``</s>`` sink
         columns so content-token interactions remain clearly visible.
         """
+        if not self.has_transformer_intent:
+            return {
+                "tokens": [],
+                "matrix": np.empty((0, 0)),
+                "cls_saliency": [],
+                "num_layers": 0,
+                "unavailable_reason": (
+                    "Interactive Self-Attention requires Transformer weights (`model.safetensors`), "
+                    "which are excluded from Git (>100 MB). View the saved CLS-masked heatmap below or run locally."
+                ),
+            }
         cleaned = clean_text(raw_text)
         enc = self.clf_tok(
             cleaned, return_tensors="pt", truncation=True, max_length=64

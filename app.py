@@ -22,6 +22,7 @@ import streamlit as st
 
 PROJECT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = PROJECT_DIR / "outputs"
+ASSETS_DIR = PROJECT_DIR / "assets"
 DATA_DIR = PROJECT_DIR / "data"
 
 PRESET_TICKETS = {
@@ -49,9 +50,21 @@ st.set_page_config(
 )
 
 
-@st.cache_resource(show_spinner="Loading local NLP models (XLM-RoBERTa Intent + NER, Bouncer, BPE, Baselines)...")
+@st.cache_resource(show_spinner="Loading NLP models and artifacts...")
 def get_pipeline() -> SupportIntelligencePipeline:
-    return SupportIntelligencePipeline(artifact_dir=PROJECT_DIR / "artifacts")
+    art_dir = Path(os.environ.get("NLP_ARTIFACT_DIR") or (PROJECT_DIR / "artifacts"))
+    hf_intent = os.environ.get("HF_INTENT_REPO")
+    hf_ner = os.environ.get("HF_NER_REPO")
+    if (PROJECT_DIR / ".streamlit" / "secrets.toml").is_file() or (
+        Path.home() / ".streamlit" / "secrets.toml"
+    ).is_file():
+        hf_intent = hf_intent or st.secrets.get("HF_INTENT_REPO")
+        hf_ner = hf_ner or st.secrets.get("HF_NER_REPO")
+    return SupportIntelligencePipeline(
+        artifact_dir=art_dir,
+        hf_intent_repo=hf_intent,
+        hf_ner_repo=hf_ner,
+    )
 
 
 @st.cache_data
@@ -179,6 +192,13 @@ def main() -> None:
     pipeline = get_pipeline()
     bench = load_benchmark_artifacts()
 
+    if not pipeline.has_transformer_intent or not pipeline.has_transformer_ner:
+        st.info(
+            "**Cloud Lite Mode Active** — Using `BPE` + `Char 3-Gram Bouncer` + "
+            f"`{pipeline.active_intent_model}` + `{pipeline.active_ner_model}` (fine-tuned `model.safetensors` >100 MB are "
+            "excluded from GitHub and run locally with the full Kaggle bundle, or via optional `HF_INTENT_REPO` / `HF_NER_REPO`)."
+        )
+
     with st.sidebar:
         st.header("Ticket Controls")
         st.selectbox(
@@ -196,16 +216,23 @@ def main() -> None:
 
         st.divider()
         st.subheader("Explainability & Comparison")
-        run_comparisons = st.checkbox("Compare with mBERT, TF-IDF & HMM NER", value=True)
+        run_comparisons = st.checkbox("Compare available Intent & NER models", value=True)
         run_lime = st.checkbox("Compute LIME Explanation", value=True)
         lime_samples = st.slider("LIME Perturbation Samples", min_value=40, max_value=200, value=80, step=20)
         exclude_special = st.checkbox("Mask <s> / </s> CLS Sink in Attention", value=True)
-        layer_num = st.slider("Transformer Attention Layer", min_value=1, max_value=12, value=12)
+        layer_num = st.slider(
+            "Transformer Attention Layer",
+            min_value=1,
+            max_value=12,
+            value=12,
+            disabled=not pipeline.has_transformer_intent,
+        )
 
         st.divider()
         st.markdown("**Runtime Info**")
         st.write(f"Device: `{pipeline.device}`")
-        st.write(f"Best Classifier: `{pipeline.best_classifier_name}`")
+        st.write(f"Intent Engine: `{pipeline.active_intent_model}`")
+        st.write(f"NER Engine: `{pipeline.active_ner_model}`")
         st.write(f"Bouncer Threshold: `{pipeline.bouncer.threshold:.2f}` PPL")
 
     if "ticket_input" not in st.session_state:
@@ -255,7 +282,7 @@ def main() -> None:
                 with st.expander(f"BPE Subword Tokens ({len(result['bpe_tokens'])} tokens)", expanded=False):
                     st.write(" ".join(f"`{tok}`" for tok in result["bpe_tokens"]))
 
-                st.subheader("Stage 4: Extracted Entities (XLM-RoBERTa NER)")
+                st.subheader(f"Stage 4: Extracted Entities ({pipeline.active_ner_model})")
                 st.markdown(render_bio_highlight_html(result["ner_bio"]), unsafe_allow_html=True)
                 if result["entities"]:
                     st.json(result["entities"])
@@ -313,11 +340,20 @@ def main() -> None:
                             "Normalized CLS Attention": attn_data["cls_saliency"],
                         }).sort_values("Normalized CLS Attention", ascending=False)
                         st.dataframe(cls_df, width="stretch", hide_index=True)
+                else:
+                    st.info(attn_data.get("unavailable_reason", "Attention map unavailable in Cloud Lite Mode."))
+                    masked_img = ASSETS_DIR / "attention_heatmap_cls_masked.png"
+                    if masked_img.exists():
+                        st.image(
+                            str(masked_img),
+                            caption="Reference: XLM-RoBERTa Layer 12 Attention (CLS Sink Masked)",
+                            width="stretch",
+                        )
 
             st.divider()
             st.subheader("Live Model Comparison on Current Ticket")
             if run_comparisons:
-                with st.spinner("Running mBERT, TF-IDF + LogReg, and HMM + Viterbi NER..."):
+                with st.spinner("Running available intent & NER models..."):
                     cmp_data = pipeline.compare_models(raw_text, include_mbert=True)
                 cmp_df = pd.DataFrame([
                     {
@@ -330,15 +366,14 @@ def main() -> None:
                 ])
                 st.dataframe(cmp_df, width="stretch", hide_index=True)
 
-                ner_c1, ner_c2 = st.columns(2)
-                with ner_c1:
-                    st.markdown("**XLM-RoBERTa NER (Transformer)**")
-                    st.json(cmp_data["ner_comparison"]["XLM-RoBERTa NER"]["entities"])
-                with ner_c2:
-                    st.markdown("**HMM + Viterbi NER (Classical Baseline)**")
-                    st.json(cmp_data["ner_comparison"]["HMM + Viterbi NER"]["entities"])
+                ner_items = list(cmp_data["ner_comparison"].items())
+                ner_cols = st.columns(len(ner_items))
+                for col, (ner_name, ner_payload) in zip(ner_cols, ner_items):
+                    with col:
+                        st.markdown(f"**{ner_name}**")
+                        st.json(ner_payload["entities"])
             else:
-                st.info("Enable 'Compare with mBERT, TF-IDF & HMM NER' in the sidebar to view live baselines.")
+                st.info("Enable 'Compare available Intent & NER models' in the sidebar to view live baselines.")
 
     with tab_eval:
         st.subheader("Stage 6: Held-Out Gold Test Evaluation")
@@ -370,10 +405,13 @@ def main() -> None:
             ("lime_explanation.png", "Stage 5: Notebook LIME Explanation"),
             ("attention_heatmap.png", "Stage 5: Notebook Attention Heatmap (raw <s> CLS sink)"),
         ]
+        masked_path = ASSETS_DIR / "attention_heatmap_cls_masked.png"
+        if masked_path.exists():
+            plot_specs.append(("__ASSET_MASKED__", "Stage 5: CLS-Sink Masked Attention Heatmap"))
         for idx in range(0, len(plot_specs), 2):
             pcol1, pcol2 = st.columns(2)
             for col, (fname, caption) in zip((pcol1, pcol2), plot_specs[idx : idx + 2]):
-                fpath = OUTPUT_DIR / fname
+                fpath = masked_path if fname == "__ASSET_MASKED__" else OUTPUT_DIR / fname
                 if fpath.exists():
                     col.image(str(fpath), caption=caption, width="stretch")
 
